@@ -721,7 +721,7 @@ footer{padding:8px 0 0;overflow:hidden}
           </div>
         </div>
         <div class="crow" id="phoneRow" hidden>
-          <p class="clabel">Phone and WhatsApp</p>
+          <p class="clabel">WhatsApp</p>
           <p class="cval" id="phoneVal"></p>
           <div class="cacts">
             <button class="btn btn-light" type="button" id="phoneCopy">Copy number</button>
@@ -814,7 +814,7 @@ footer{padding:8px 0 0;overflow:hidden}
 
 /* contact: visible address and number, copy buttons (no mail app needed) */
 (function(){
-  const PHONE=''; // e.g. '+1 512 555 0134'. Leave empty to hide the phone row.
+  const PHONE='+54 9 11 6639-3309'; // shown as text; WhatsApp link uses the digits
   const toast=document.getElementById('copied');
   function copy(t,label){
     const done=()=>{toast.textContent=label+' copied: '+t;clearTimeout(copy.t);copy.t=setTimeout(()=>toast.textContent='',3000)};
