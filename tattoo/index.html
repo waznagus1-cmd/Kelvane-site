@@ -5,9 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ironwren Tattoo, Austin TX: flash and custom work</title>
 <meta name="description" content="Ironwren Tattoo in Austin, Texas. Pick a flash piece off the wall or start a custom tattoo, choose your artist and hold your chair with a deposit.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://kelvanestudio.com/tattoo/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ironwren Tattoo, a sample site by Kelvane Studio">
+<meta property="og:description" content="Try a booking-ready tattoo studio site: claim a flash piece, pick an artist and hold the chair with a deposit.">
+<meta property="og:image" content="https://kelvanestudio.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="../fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/familjen.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="img/sheet-c.webp" fetchpriority="high">
+<link rel="preload" as="image" href="img/sheet-c-960.webp" imagesrcset="img/sheet-c-640.webp 640w, img/sheet-c-960.webp 960w" imagesizes="(max-width:900px) 72vw, 450px" fetchpriority="high">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231E2622'/%3E%3Ctext x='32' y='46' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='40' fill='%23F4EEE2'%3EI%3C/text%3E%3C/svg%3E">
 <style>
 @font-face{font-family:'Familjen Grotesk';src:url('../fonts/familjen.woff2') format('woff2');font-weight:400 700;font-display:swap}
@@ -82,6 +89,13 @@ nav.main a:hover{color:var(--cream)}
 
 /* sections */
 section{padding:110px 0}
+.revs{background:var(--paper-2)}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.rev{margin:0;border-top:1px solid var(--ink);padding-top:22px}
+.rev blockquote{margin:0 0 18px;font-family:var(--display);font-size:clamp(24px,2.2vw,30px);line-height:1.12;letter-spacing:-.005em}
+.rev figcaption{font-size:14.5px;color:var(--muted)}
+.rev figcaption b{color:var(--red);font-weight:600}
+@media (max-width:860px){.rev-grid{grid-template-columns:1fr}}
 .head{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end;margin-bottom:56px}
 h2{font-family:var(--display);font-weight:400;font-size:clamp(46px,5.6vw,80px);line-height:.98;letter-spacing:-.015em}
 h2 em{font-style:italic;color:var(--red)}
@@ -108,6 +122,8 @@ h2 em{font-style:italic;color:var(--red)}
 .cut{display:block;background-repeat:no-repeat;border-radius:3px}
 .cut.w{width:100%}.cut.t{height:100%}
 .cut.img{background-size:cover}
+.pic img.cut{width:auto;height:auto;max-width:100%;max-height:100%;min-width:0;min-height:0}
+.flash .frame{width:100%;overflow:visible}.flash .frame .pic{position:relative;height:100%;min-height:0}
 
 /* ways */
 .ways{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}
@@ -302,9 +318,9 @@ textarea.f-in{min-height:110px;resize:vertical}
       <div class="facts"><div><b>From $100</b><span>flash, all in</span></div><div><b>$50</b><span>holds your chair</span></div><div><b>48 hours</b><span>to reschedule, free</span></div></div>
     </div>
     <div class="wall" aria-hidden="true">
-      <img class="sh s2" src="img/sheet-a-960.webp" width="960" height="767" alt="" decoding="async">
-      <img class="sh s1" src="img/sheet-c.webp" width="1280" height="1009" alt="" fetchpriority="high">
-      <img class="sh s3" src="img/sheet-f-960.webp" width="960" height="767" alt="" decoding="async">
+      <img class="sh s2" src="img/sheet-a-640.webp" srcset="img/sheet-a-640.webp 640w, img/sheet-a-960.webp 960w" sizes="(max-width:900px) 48vw, 300px" width="960" height="767" alt="" decoding="async">
+      <img class="sh s1" src="img/sheet-c-960.webp" srcset="img/sheet-c-640.webp 640w, img/sheet-c-960.webp 960w" sizes="(max-width:900px) 72vw, 450px" width="960" height="757" alt="" fetchpriority="high">
+      <img class="sh s3" src="img/sheet-f-640.webp" srcset="img/sheet-f-640.webp 640w, img/sheet-f-960.webp 960w" sizes="(max-width:900px) 46vw, 290px" width="960" height="767" alt="" decoding="async">
     </div>
   </div>
 </section>
@@ -331,6 +347,18 @@ textarea.f-in{min-height:110px;resize:vertical}
   <div class="wrap">
     <div class="head rv"><h2 id="art-h">The <em>artists</em></h2><p>Each artist keeps their own calendar and drawing days. Book one by name, or take the first opening.</p></div>
     <div class="artists" id="artist-cards"></div>
+  </div>
+</section>
+
+<section class="revs" id="reviews" aria-labelledby="rev-h">
+  <div class="wrap">
+    <div class="head rv"><h2 id="rev-h">Healed, <em>not just fresh</em></h2><p>What people say after the piece has settled in. Sample reviews for this concept site.</p></div>
+    <div class="rev-grid">
+      <figure class="rev rv"><blockquote>I booked the swallow on my lunch break and paid the deposit in a minute. Mara had it stenciled before I sat down.</blockquote><figcaption><b>Friends swallow</b> with Mara, healed 6 months</figcaption></figure>
+      <figure class="rev rv"><blockquote>First tattoo. Ilse sent the sketch two days before and changed the stem when I asked. No awkward DMs.</blockquote><figcaption><b>Custom rose</b> with Ilse, healed 1 year</figcaption></figure>
+      <figure class="rev rv"><blockquote>The price on the wall was the price I paid. The deposit came off the total like the site said.</blockquote><figcaption><b>Eagle and anchor</b> with Dez, healed 8 months</figcaption></figure>
+    </div>
+    <p class="note">Names, reviews and prices on this page are examples.</p>
   </div>
 </section>
 
@@ -409,19 +437,8 @@ textarea.f-in{min-height:110px;resize:vertical}
 
 <script>
 const WM='img/';
-const SHEET={
- A:WM+'sheet-a.webp',
- C:WM+'sheet-c.webp',
- F:WM+'sheet-f.webp',
- E:WM+'sheet-e.webp'
-};
-const SHEET_AR=1280/1012;
-// [sheet, x%, y%, w%, h%] of each design on its sheet
-const CROPS={
- redmoth:['C',8,10,28,36], friends:['C',8,42,30,45], rose:['C',35,40,30,56], swallow:['C',62,47,28,38],
- monarch:['C',63,12,30,40], dagger:['A',34,6,18,35], flagwing:['A',50,7,40,31], ship:['A',38,40,24,56],
- eagle:['A',60,40,33,52], horse:['F',10,52,38,40], wings:['F',60,8,32,38], heart:['E',8,6,22,34]
-};
+// each flash piece is cropped into its own small image: [width, height]
+const FL={"redmoth":[397,302],"friends":[373,460],"wings":[460,387],"dagger":[192,317],"swallow":[346,333],"flagwing":[460,292],"rose":[319,460],"ship":[277,460],"heart":[294,317],"monarch":[320,434],"horse":[460,316],"eagle":[396,460]};
 const PHOTOS={
  custom:WM+'performer.webp',
  mara:WM+'ship.webp',
@@ -430,8 +447,8 @@ const PHOTOS={
 };
 function svg(k){
   if(PHOTOS[k])return `<span class="pic" aria-hidden="true"><span class="cut img t" style="aspect-ratio:.62;background-image:url('${PHOTOS[k]}')"></span></span>`;
-  const [s,x,y,w,h]=CROPS[k];const ar=(w/h)*SHEET_AR;
-  return `<span class="pic" aria-hidden="true"><span class="cut ${ar>=1?'w':'t'}" style="aspect-ratio:${ar.toFixed(3)};background-image:url('${SHEET[s]}');background-size:${(10000/w).toFixed(1)}% ${(10000/h).toFixed(1)}%;background-position:${(x/(100-w)*100).toFixed(1)}% ${(y/(100-h)*100).toFixed(1)}%"></span></span>`;
+  const [w,h]=FL[k];
+  return `<span class="pic" aria-hidden="true"><img class="cut ${w>=h?'w':'t'}" src="${WM}f/${k}.webp" width="${w}" height="${h}" alt="" loading="lazy" decoding="async" style="aspect-ratio:${w}/${h}"></span>`;
 }
 
 const FLASH=[

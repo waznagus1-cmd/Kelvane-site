@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Oriel Aesthetics — Med spa demo by Kelvane Studio</title>
 <meta name="description" content="Concept med spa website by Kelvane Studio: treatments grouped by concern, every price published, and online booking with a deposit, all on the spa's own site.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://kelvanestudio.com/oriel/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Oriel Aesthetics, a sample site by Kelvane Studio">
+<meta property="og:description" content="Try a booking-ready med spa site: treatments by concern, every price published, and booking with a deposit.">
+<meta property="og:image" content="https://kelvanestudio.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%2316312D'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-size='34' fill='%23EEF2EF'%3EO%3C/text%3E%3C/svg%3E">
 <link rel="preload" href="../fonts/young-serif.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/hanken.woff2" as="font" type="font/woff2" crossorigin>
@@ -35,7 +42,7 @@ p{margin:0}
 .muted{color:var(--stone)}
 
 /* film grain over everything, very light */
-.grain{position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.07;mix-blend-mode:multiply;
+.grain{position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.05;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 
 .btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:999px;font:600 15px/1 var(--sans);padding:15px 24px;cursor:pointer;text-decoration:none;transition:background .2s,color .2s}
@@ -73,7 +80,7 @@ p{margin:0}
 @keyframes fade{to{opacity:1}}
 
 /* live widget (corner) */
-.live{display:flex;gap:14px;align-items:center;background:rgba(250,251,249,.75);backdrop-filter:blur(12px);border:1px solid rgba(22,49,45,.12);border-radius:16px;padding:12px 16px;font-size:14.5px;line-height:1.35;max-width:300px}
+.live{display:flex;gap:14px;align-items:center;background:rgba(250,251,249,.96);border:1px solid rgba(22,49,45,.12);border-radius:16px;padding:12px 16px;font-size:14.5px;line-height:1.35;max-width:300px}
 .pulse{width:10px;height:10px;border-radius:50%;background:#3E8E6E;flex:none;box-shadow:0 0 0 0 rgba(62,142,110,.5);animation:pulse 2.4s infinite}
 @keyframes pulse{70%{box-shadow:0 0 0 10px rgba(62,142,110,0)}100%{box-shadow:0 0 0 0 rgba(62,142,110,0)}}
 .live b{font-weight:600}
@@ -91,6 +98,10 @@ p{margin:0}
 @keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 .q{font-size:15px;color:var(--stone);margin-bottom:14px}
 .chips{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.visit{display:inline-flex;gap:4px;padding:4px;border-radius:999px;background:rgba(22,49,45,.07);margin-bottom:14px}
+.visit button{border:0;background:none;font:600 13.5px var(--sans);color:var(--spruce);padding:8px 14px;border-radius:999px;cursor:pointer;transition:background .2s,color .2s}
+.visit button[aria-pressed=true]{background:var(--spruce);color:#fff}
+.rec{display:block;font-style:normal;font-weight:600;color:#2F7A63;margin-top:2px}
 .chip{appearance:none;border:1.5px solid var(--line);background:var(--porcelain);border-radius:14px;padding:14px 15px;text-align:left;font:500 15.5px/1.3 var(--sans);color:var(--spruce);cursor:pointer;transition:border-color .15s,background .15s}
 .chip small{display:block;font-weight:400;font-size:13px;color:var(--stone);margin-top:3px}
 .chip:hover{border-color:var(--sage)}
@@ -214,7 +225,7 @@ footer{background:var(--spruce);color:#C9D8D1;padding:clamp(72px,9vw,120px) 0 12
 .foot{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:40px}
 .foot h3{color:#fff;font-size:clamp(32px,3.6vw,52px);line-height:1.05;margin-bottom:24px;max-width:14ch}
 .foot .lbl{color:#fff;font-weight:600;margin-bottom:8px}
-.wordmark{font-family:var(--serif);font-size:clamp(120px,27vw,420px);line-height:.8;color:#24453F;margin-top:72px;letter-spacing:-.04em;white-space:nowrap}
+.wordmark{display:block;width:clamp(280px,63vw,982px);height:auto;margin-top:72px;overflow:visible}.wordmark text{font-family:var(--serif);font-size:300px;letter-spacing:-12px;fill:#24453F}
 .small{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13.5px;color:#93AAA1;margin-top:28px}
 @media (max-width:760px){.foot{grid-template-columns:1fr}}
 
@@ -232,6 +243,8 @@ footer{background:var(--spruce);color:#C9D8D1;padding:clamp(72px,9vw,120px) 0 12
   .hero h1 .ln span,.hero-sub,.booker{transform:none;filter:none;opacity:1}
   .sig path{stroke-dashoffset:0}
 }
+@media (max-width:760px),(hover:none){.grain{display:none}}
+.pill{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(22,49,45,.97)}
 </style>
 </head>
 <body>
@@ -254,7 +267,7 @@ footer{background:var(--spruce);color:#C9D8D1;padding:clamp(72px,9vw,120px) 0 12
     <div>
       <h1><span class="ln"><span>Look like</span></span><span class="ln"><span>yourself on</span></span><span class="ln"><span>a good day.</span></span></h1>
       <div class="hero-sub">
-        <p>Injectables, skin and laser treatments in Charleston, planned and performed by licensed clinicians.</p>
+        <p>Injectables, skin and laser treatments in Charleston, planned and performed by licensed clinicians. First consultation free, Botox from $13 a unit.</p>
         <div class="live" aria-live="off"><span class="pulse" aria-hidden="true"></span><span>Next opening <b id="nextOpen">today, 2:30 pm</b><br>with Jess Moreland, RN</span></div>
       </div>
     </div>
@@ -264,7 +277,7 @@ footer{background:var(--spruce);color:#C9D8D1;padding:clamp(72px,9vw,120px) 0 12
         <strong id="stepTitle">Book a visit</strong>
         <div class="steps" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i></div>
       </div>
-      <div class="step active" data-step="1"><p class="q">Step 1 of 5. What would you like to work on?</p><div class="chips" id="concerns"></div></div>
+      <div class="step active" data-step="1"><div class="visit" id="visit" role="group" aria-label="Have you been to Oriel before?"><button type="button" data-v="new" aria-pressed="false">First visit</button><button type="button" data-v="back" aria-pressed="false">I've been before</button></div><p class="q">Step 1 of 5. What would you like to work on?</p><div class="chips" id="concerns"></div></div>
       <div class="step" data-step="2"><p class="q">Step 2 of 5. Choose a treatment, or start with a free consultation.</p><div class="list" id="treatList"></div></div>
       <div class="step" data-step="3"><p class="q">Step 3 of 5. Who would you like to see?</p><div class="list" id="provList"></div></div>
       <div class="step" data-step="4"><p class="q">Step 4 of 5. Pick a day and time.</p><div class="slots-day" id="days"></div><div class="times" id="times"></div></div>
@@ -385,7 +398,7 @@ footer{background:var(--spruce);color:#C9D8D1;padding:clamp(72px,9vw,120px) 0 12
       <div><p class="lbl">Visit</p><p>214 King Street<br>Charleston, SC</p><p style="margin-top:12px">(843) 555-0142</p></div>
       <div><p class="lbl">Hours</p><p>Tuesday to Friday, 9am to 7pm</p><p>Saturday, 9am to 3pm</p></div>
     </div>
-    <div class="wordmark" aria-hidden="true">Oriel</div>
+    <svg class="wordmark" viewBox="0 0 702 236" aria-hidden="true" focusable="false"><text x="0" y="222">Oriel</text></svg>
     <div class="small"><span>Oriel Aesthetics is a fictional clinic. Names, reviews, figures and prices on this page are examples.</span><span>Design and booking system by <a href="../index.html" style="color:#fff">Kelvane Studio</a></span></div>
   </div>
 </footer>
@@ -476,7 +489,8 @@ const $=s=>document.querySelector(s);
 const titles={1:"Book a visit",2:"Choose a treatment",3:"Choose a clinician",4:"Choose a time",5:"Review",6:"Confirmed"};
 function chip(html,pressed,on){const b=document.createElement("button");b.type="button";b.className="chip";b.innerHTML=html;b.setAttribute("aria-pressed",pressed?"true":"false");b.onclick=on;return b}
 function renderConcerns(){const c=$("#concerns");c.innerHTML="";DATA.concerns.forEach(x=>c.appendChild(chip(`${x.label}<small>${x.hint}</small>`,state.concern===x.id,()=>{state.concern=x.id;state.treat=null;renderConcerns();sync()})))}
-function renderTreats(){const l=$("#treatList");l.innerHTML="";(DATA.treatments[state.concern]||[]).forEach((t,i)=>l.appendChild(chip(`<span class="row"><span>${t[0]}<small>${t[1]}, ${t[3]}</small></span><span class="price">${t[2]?"$"+t[2]:"Free"}</span></span>`,state.treat===i,()=>{state.treat=i;renderTreats();sync()})))}
+function renderTreats(){const l=$("#treatList");l.innerHTML="";const list=(DATA.treatments[state.concern]||[]).map((t,i)=>[t,i]);if(state.visit==="new")list.sort((a,b)=>(a[0][2]===0?-1:0)-(b[0][2]===0?-1:0));list.forEach(([t,i])=>l.appendChild(chip(`<span class="row"><span>${t[0]}<small>${t[1]}, ${t[3]}${state.visit==="new"&&t[2]===0?'<em class="rec">Best for a first visit</em>':''}</small></span><span class="price">${t[2]?"$"+t[2]:"Free"}</span></span>`,state.treat===i,()=>{state.treat=i;renderTreats();sync()})))}
+(function(){const v=document.getElementById("visit");v.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;state.visit=b.dataset.v;v.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b?"true":"false"))})})();
 function renderProvs(){const l=$("#provList");l.innerHTML="";DATA.providers.forEach((p,i)=>l.appendChild(chip(`${p[0]}<small>${p[1]}</small>`,state.prov===i,()=>{state.prov=i;renderProvs();sync()})))}
 function openDays(n){const out=[];const now=new Date();for(let k=1;out.length<n;k++){const dt=new Date(now);dt.setDate(now.getDate()+k);const wd=dt.getDay();if(wd===0||wd===1)continue;out.push(dt)}return out}
 function renderDays(){const d=$("#days");d.innerHTML="";openDays(7).forEach(dt=>{const key=dt.toDateString();const b=document.createElement("button");b.type="button";b.className="day";b.innerHTML=`${dt.toLocaleDateString("en-US",{weekday:"short"})}<b>${dt.getDate()}</b>`;b.setAttribute("aria-pressed",state.day===key?"true":"false");b.onclick=()=>{state.day=key;state.time=null;renderDays();sync()};d.appendChild(b)});renderTimes()}
