@@ -60,6 +60,7 @@ h3{font-size:22px;letter-spacing:-.01em;line-height:1.2}
 .lede{font-size:clamp(17px,1.5vw,19px);color:var(--muted);max-width:34em}
 .dark .lede{color:var(--on-dark-2)}
 .head{display:grid;grid-template-columns:1.1fr .9fr;gap:24px 64px;align-items:end;margin-bottom:clamp(40px,5vw,64px)}
+.head.stack{grid-template-columns:1fr;gap:18px}.head.stack h2{font-size:clamp(40px,6.2vw,84px);max-width:16ch}
 @media (max-width:860px){.head{grid-template-columns:1fr}}
 :focus-visible{outline:3px solid var(--mint);outline-offset:3px;border-radius:6px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -95,10 +96,6 @@ header.site:not(.scrolled) .nav .btn{background:var(--mint);color:var(--ink)}
 .hero h1{font-family:'Fraunces','Fraunces Display Fallback',Georgia,serif;font-size:clamp(46px,7.2vw,100px);letter-spacing:-.035em;line-height:.98;font-variation-settings:"SOFT" 100}
 .hero h1 .ln{display:block;animation:rise .7s var(--ease) both}
 .hero h1 .ln:nth-of-type(2){animation-delay:.07s}.hero h1 .ln:nth-of-type(3){animation-delay:.14s}
-.rot{display:inline-grid;font-style:italic}
-.rot>span{grid-area:1/1;transition:opacity .35s,transform .5s var(--ease)}
-.rot>span:not(.on){opacity:0;transform:translateY(.35em)}
-.rot>span.out{opacity:0;transform:translateY(-.3em);transition:opacity .2s,transform .4s}
 .hero .lede{margin-top:28px;color:var(--on-dark-2);animation:rise .7s var(--ease) .2s both}
 .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px;animation:rise .7s var(--ease) .26s both}
 .fine{margin-top:18px;font-size:15px;color:var(--on-dark-2)}
@@ -111,8 +108,14 @@ header.site:not(.scrolled) .nav .btn{background:var(--mint);color:var(--ink)}
 /* phone */
 .stage{position:relative;display:grid;justify-items:center;padding-bottom:32px;animation:fade .8s var(--ease) .15s both}
 @keyframes fade{from{opacity:0;transform:translateY(14px) scale(.98)}}
-.stage::before{content:"";position:absolute;width:min(440px,96%);aspect-ratio:1;top:50%;left:50%;transform:translate(-50%,-54%);border-radius:50%;background:var(--ink-2);box-shadow:inset 0 0 0 1px rgba(255,255,255,.06)}
-.phone{position:relative;width:292px;height:540px;border-radius:46px;background:#0F0B1F;padding:11px;box-shadow:0 18px 32px -12px rgba(0,0,0,.55),inset 0 0 0 1.5px #3A3260}
+.cal{position:absolute;top:50%;left:50%;width:min(500px,118%);transform:translate(-50%,-55%) rotate(-5deg);display:grid;grid-template-columns:repeat(5,1fr);gap:8px;padding:22px;border-radius:26px;background:var(--ink-2);box-shadow:inset 0 0 0 1px rgba(255,255,255,.06),0 40px 80px -40px rgba(0,0,0,.6)}
+.cal b{font:600 12.5px var(--sans);color:var(--on-dark-2);text-align:center;padding-bottom:4px}
+.cal i{height:30px;border-radius:8px;background:rgba(255,255,255,.05)}
+.cal i.k{background:rgba(126,217,198,.3)}
+.cal i.n{transition:background .5s var(--ease),box-shadow .5s var(--ease)}
+.cal i.n.on{background:var(--mint);box-shadow:0 0 0 4px rgba(126,217,198,.18)}
+@media (max-width:520px){.cal{width:112%}}
+.phone{position:relative;width:292px;height:500px;border-radius:46px;background:#0F0B1F;padding:11px;box-shadow:0 18px 32px -12px rgba(0,0,0,.55),inset 0 0 0 1.5px #3A3260}
 .screen{position:relative;height:100%;border-radius:36px;background:#F7F8F6;overflow:hidden;color:#16312D;font-size:14px}
 .notch{width:96px;height:24px;border-radius:0 0 14px 14px;background:#0F0B1F;margin:0 auto}
 .url{display:flex;align-items:center;justify-content:center;gap:6px;margin:10px 14px 0;padding:7px;border-radius:10px;background:#E9ECEA;font-size:11.5px;color:#4A5753}
@@ -205,17 +208,23 @@ header.site:not(.scrolled) .nav .btn{background:var(--mint);color:var(--ink)}
 .rows dd{color:var(--muted)}
 @media (max-width:760px){.inc,.rows>div{grid-template-columns:1fr}}
 
-/* process */
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;position:relative}
-.steps::before{content:"";position:absolute;left:0;right:0;top:18px;height:1px;background:rgba(255,255,255,.2)}
-.steps li{position:relative;padding-top:52px}
-.steps li::before{content:"";position:absolute;left:0;top:10px;width:17px;height:17px;border-radius:50%;background:var(--ink);box-shadow:inset 0 0 0 2px var(--mint)}
+/* process: one big number, steps as a vertical timeline */
+.proc{display:grid;grid-template-columns:1fr 1fr;gap:48px clamp(48px,7vw,112px);align-items:start}
+.proc-lead{position:sticky;top:120px}
+.days{font:500 clamp(140px,19vw,280px)/.8 var(--display);letter-spacing:-.06em;color:#fff;font-variation-settings:"SOFT" 100;margin:0 0 28px -.04em}
+.days small{font:600 clamp(18px,1.6vw,22px) var(--sans);letter-spacing:0;color:var(--on-dark-2);margin-left:14px;vertical-align:top;position:relative;top:.6em}
+.proc-lead h2{max-width:13ch}
+.proc-lead .lede{margin-top:20px}
+.steps{position:relative;display:grid;gap:0;padding-left:40px}
+.steps::before{content:"";position:absolute;left:8px;top:14px;bottom:14px;width:1px;background:rgba(255,255,255,.2)}
+.steps li{position:relative;padding:0 0 clamp(36px,4vw,52px)}
+.steps li:last-child{padding-bottom:0}
+.steps li::before{content:"";position:absolute;left:-40px;top:6px;width:17px;height:17px;border-radius:50%;background:var(--ink);box-shadow:inset 0 0 0 2px var(--mint)}
 .steps li:last-child::before{background:var(--mint)}
-.when{font-size:14px;font-weight:700;color:var(--mint);margin-bottom:8px}
-.steps h3{margin-bottom:8px;color:#fff}
-.steps p{font-size:15.5px;color:var(--on-dark-2)}
-@media (max-width:860px){.steps{grid-template-columns:1fr 1fr;row-gap:36px}.steps::before{display:none}}
-@media (max-width:520px){.steps{grid-template-columns:1fr}}
+.when{font-size:14px;font-weight:700;color:var(--mint);margin-bottom:6px}
+.steps h3{font-size:clamp(24px,2.4vw,30px);margin-bottom:8px;color:#fff}
+.steps p{font-size:16px;color:var(--on-dark-2);max-width:40ch}
+@media (max-width:860px){.proc{grid-template-columns:1fr}.proc-lead{position:static}}
 
 /* pricing */
 .prices{display:grid;grid-template-columns:1fr 1fr;gap:20px}
@@ -308,7 +317,7 @@ footer{padding:56px 0 0;overflow:hidden}
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <h1><span class="sr">Websites that book the appointment.</span><span class="ln" aria-hidden="true">Websites that</span><span class="ln" aria-hidden="true">book the</span><span class="ln" aria-hidden="true"><span class="rot" id="rot"><span class="on">appointment.</span><span>session.</span><span>consult.</span><span>deposit.</span></span></span></h1>
+      <h1><span class="sr">Websites that book the appointment.</span><span class="ln" aria-hidden="true">Websites that</span><span class="ln" aria-hidden="true">book the</span><span class="ln" aria-hidden="true">appointment.</span></h1>
       <p class="lede">We design and build websites for med spas and tattoo studios across the US, with booking and deposits built right into your site. Clients pick a service, choose a time and pay to hold it, without ever leaving your brand.</p>
       <div class="ctas">
         <a class="btn btn-mint" href="#contact">Get a free site review</a>
@@ -318,6 +327,7 @@ footer{padding:56px 0 0;overflow:hidden}
     </div>
 
     <div class="stage">
+      <div class="cal" id="cal" aria-hidden="true"></div>
       <div class="phone" id="phone" role="group" aria-label="Sample booking flow. Tap the options to try it.">
         <div class="screen">
           <div class="notch" aria-hidden="true"></div>
@@ -339,12 +349,12 @@ footer{padding:56px 0 0;overflow:hidden}
             <button type="button" class="opt">Free consultation <small>Free</small></button>
           </div>
           <div class="scene" data-s="2">
-            <p class="q">Thursday, 2 open times left</p>
+            <p class="q">Saturday, 2 open times left</p>
             <div class="slots"><span class="off">9:00</span><button type="button">10:15</button><span class="off">11:30</span><span class="off">1:00</span><button type="button" data-pick>2:30</button><span class="off">4:00</span></div>
           </div>
           <div class="scene" data-s="3">
             <p class="q">Review and hold your spot</p>
-            <div class="sum"><div><span>Botox</span><span>$260</span></div><div><span>Thu, 2:30 pm</span><span>Jess, RN</span></div><div><span>Due today</span><span><b>$50</b></span></div></div>
+            <div class="sum"><div><span>Botox</span><span>$260</span></div><div><span>Sat, 2:30 pm</span><span>Jess, RN</span></div><div><span>Due today</span><span><b>$50</b></span></div></div>
             <button type="button" class="pay" data-pick>Pay $50 deposit</button>
           </div>
           <div class="scene done" data-s="4">
@@ -402,7 +412,7 @@ footer{padding:56px 0 0;overflow:hidden}
 
 <section class="band white" id="work">
   <div class="wrap">
-    <div class="head">
+    <div class="head stack">
       <h2>Two sample sites you can book on.</h2>
       <p class="lede">Concept projects for fictional studios, built to show how a booking-ready website feels. Go ahead and book something. Nothing is charged.</p>
     </div>
@@ -463,9 +473,10 @@ footer{padding:56px 0 0;overflow:hidden}
 </section>
 
 <section class="band dark" id="process">
-  <div class="wrap">
-    <div class="head">
-      <h2>From first call to launch in 21 days.</h2>
+  <div class="wrap proc">
+    <div class="proc-lead">
+      <p class="days" aria-hidden="true">21<small>days</small></p>
+      <h2>From first call to a live site in 21 days.</h2>
       <p class="lede">About two hours of your time in total. We handle the rest and update you every week.</p>
     </div>
     <ol class="steps">
@@ -585,15 +596,16 @@ footer{padding:56px 0 0;overflow:hidden}
 
   const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* rotating word */
-  const rot=[...document.querySelectorAll('#rot>span')];let ri=0;
-  if(!reduce)setInterval(()=>{if(document.hidden)return;const a=rot[ri];ri=(ri+1)%rot.length;a.classList.remove('on');a.classList.add('out');rot[ri].classList.remove('out');rot[ri].classList.add('on');setTimeout(()=>a.classList.remove('out'),500)},2800);
+
+  /* week view behind the phone: booked slots in mint, one fills when the phone books */
+  {const c=document.getElementById('cal');let h='';['Tue','Wed','Thu','Fri','Sat'].forEach(d=>h+='<b>'+d+'</b>');
+   const booked=[0,3,6,7,9,12,15,16,19,21,23,26,28,31,33];for(let k=0;k<35;k++)h+='<i class="'+(k===24?'n':booked.includes(k)?'k':'')+'"></i>';c.innerHTML=h}
 
   /* phone: plays on its own until the visitor taps, then follows their taps */
   const scenes=[...document.querySelectorAll('.scene')],bars=[...document.querySelectorAll('#pbar i')],badge=document.getElementById('badge');
   let i=0,auto=!reduce,timers=[],visible=true;
   const later=(f,t)=>timers.push(setTimeout(f,t));
-  function show(n){i=n;scenes.forEach(s=>{s.classList.toggle('show',+s.dataset.s===n);s.querySelectorAll('.pick').forEach(p=>p.classList.remove('pick'))});bars.forEach((b,k)=>b.classList.toggle('on',k<=Math.min(n,3)));badge.classList.toggle('on',n===4)}
+  function show(n){i=n;scenes.forEach(s=>{s.classList.toggle('show',+s.dataset.s===n);s.querySelectorAll('.pick').forEach(p=>p.classList.remove('pick'))});bars.forEach((b,k)=>b.classList.toggle('on',k<=Math.min(n,3)));badge.classList.toggle('on',n===4);const ns=document.querySelector('#cal .n');if(ns)ns.classList.toggle('on',n===4)}
   function tick(){timers.forEach(clearTimeout);timers=[];if(!auto||!visible)return;show(i);const p=scenes[i].querySelector('[data-pick]');if(p)later(()=>p.classList.add('pick'),1100);later(()=>{i=(i+1)%scenes.length;tick()},i===4?3400:2300)}
   document.getElementById('phone').addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;if(auto){auto=false;timers.forEach(clearTimeout);timers=[]}if(t.id==='again'){show(0);return}t.classList.add('pick');setTimeout(()=>show(Math.min(i+1,4)),260)});
   new IntersectionObserver(([e])=>{visible=e.isIntersecting;if(visible&&auto)tick();else{timers.forEach(clearTimeout);timers=[]}}).observe(document.getElementById('phone'));
