@@ -7,13 +7,13 @@
 <meta name="description" content="Sample site by Kelvane Studio: a neighborhood café with its menu, prices and order-ahead pickup on its own website.">
 <meta name="robots" content="noindex">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23C8432B'/%3E%3Cpath d='M18 26h28v6a14 14 0 0 1-28 0z' fill='%23F7EFE2'/%3E%3C/svg%3E">
-<link rel="preload" href="../../fonts/young-serif.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="../../fonts/hanken.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../fonts/young-serif.woff2?v=3" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../fonts/hanken.woff2?v=3" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../flow.css?v=2">
 <script>if(/[?&]embed/.test(location.search))document.documentElement.classList.add("embed")</script>
 <style>
-@font-face{font-family:'Young Serif';src:url('../../fonts/young-serif.woff2') format('woff2');font-weight:400;font-display:swap}
-@font-face{font-family:'Hanken Grotesk';src:url('../../fonts/hanken.woff2') format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'Young Serif';src:url('../../fonts/young-serif.woff2?v=3') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Hanken Grotesk';src:url('../../fonts/hanken.woff2?v=3') format('woff2');font-weight:100 900;font-display:swap}
 :root{--cream:#F7EFE2;--cream-2:#EFE3CF;--tomato:#C8432B;--olive:#3E4A2A;--ink:#2A211B;--muted:#6E6156;--line:#E2D4BE;--serif:'Young Serif',Georgia,serif;--sans:'Hanken Grotesk',Arial,sans-serif}
 *{box-sizing:border-box}
 body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
@@ -68,6 +68,7 @@ section{padding:clamp(64px,9vw,112px) 0}
 footer{background:var(--ink);color:#C9BBA8;padding:36px 0;font-size:14.5px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media(max-width:600px){nav .wrap{height:64px;gap:12px}.logo{font-size:20px;white-space:nowrap}.logo svg{width:30px;height:30px}nav .btn{white-space:nowrap;min-height:38px;padding:0 14px;font-size:14px}}
 </style>
 </head>
 <body>
