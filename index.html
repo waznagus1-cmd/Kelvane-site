@@ -7,7 +7,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%233B2C6B'/%3E%3Cpath d='M22 16v32' stroke='%23fff' stroke-width='7' stroke-linecap='round'/%3E%3Cpath d='M44 16L24 33' stroke='%23fff' stroke-width='7' stroke-linecap='round'/%3E%3Cpath d='M29 36l7 8 14-18' stroke='%237ED9C6' stroke-width='7' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E">
 <meta name="description" content="Kelvane Studio designs and builds fast, custom websites for small businesses across the US, with booking, ordering or quote requests built in. $500, live in 21 days.">
 <link rel="canonical" href="https://kelvanestudio.com/">
-<meta name="theme-color" content="#221A3D">
+<meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://kelvanestudio.com/">
 <meta property="og:site_name" content="Kelvane Studio">
@@ -19,251 +19,175 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="apple-touch-icon" href="favicon.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Kelvane Studio","url":"https://kelvanestudio.com/","logo":"https://kelvanestudio.com/favicon.png","image":"https://kelvanestudio.com/og.png","email":"agustin@kelvanestudio.com","telephone":"+5491166393309","description":"Custom websites for small businesses across the US, with booking, ordering or quote requests built in.","areaServed":"US","founder":{"@type":"Person","name":"Agustín Wazne"},"priceRange":"$"}</script>
-<link rel="preload" href="fonts/fraunces-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/fraunces-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/hanken.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/outfit-600.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-
-/* VOICE: a calm, exact studio talking to busy US small-business owners.
-   IDEA: one clear next step at every point, for any kind of local business.
-   PICTURE: one phone that switches between four businesses, then the four sample sites.
-   COLOUR and TYPE: ink night bands and lavender paper, mint only for "booked"; Fraunces for display, Manrope for text.
-   LAYOUT: full-bleed bands that alternate dark and light; one composition per screen; no scroll-triggered fades. */
-@font-face{font-family:'Fraunces';src:url('fonts/fraunces-normal.woff2') format('woff2');font-weight:500 600;font-style:normal;font-display:swap}
-@font-face{font-family:'Fraunces';src:url('fonts/fraunces-italic.woff2') format('woff2');font-weight:500 600;font-style:italic;font-display:swap}
-@font-face{font-family:'Manrope';src:url('fonts/manrope.woff2') format('woff2');font-weight:200 800;font-style:normal;font-display:swap}
-@font-face{font-family:'Outfit';src:url('fonts/outfit-600.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap}
-@font-face{font-family:'Manrope Fallback';src:local('Arial'),local('Helvetica'),local('Liberation Sans');size-adjust:104%;ascent-override:102.5%;descent-override:28.8%;line-gap-override:0%}
-@font-face{font-family:'Fraunces Fallback';src:local('Times New Roman'),local('Times'),local('Liberation Serif');size-adjust:115%;ascent-override:85%;descent-override:22.2%;line-gap-override:0%}
-@font-face{font-family:'Fraunces Display Fallback';src:local('Times New Roman'),local('Times'),local('Liberation Serif');size-adjust:98%;ascent-override:99.8%;descent-override:26%;line-gap-override:0%}
+/* KELVANE v3 — "the work is the pitch"
+   Audience: owners of US local businesses (plumbers, cafés, dentists, salons), not designers.
+   Job: in five seconds say what it is, what it costs and let them try a real sample.
+   One loud thing: the live sample site in the hero phone. Everything else quiet.
+   Type: one family (Hanken Grotesk), big and tight for display. Logo stays Outfit.
+   Colour: white and a neutral stone, plum-ink for text and dark fields, plum for actions, mint only for "live/booked". */
+@font-face{font-family:'Hanken Grotesk';src:url('fonts/hanken.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:'Outfit';src:url('fonts/outfit-600.woff2') format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:'Hanken Fallback';src:local('Arial'),local('Helvetica'),local('Liberation Sans');size-adjust:101%;ascent-override:96%;descent-override:26%;line-gap-override:0%}
 :root{
-  --ink:#221A3D;--ink-2:#2C2350;--plum:#3B2C6B;--plum-2:#4A3A80;
-  --paper:#F1EEFA;--white:#fff;--mint:#7ED9C6;--mint-wash:#E1F6F1;--rose:#FFB3C7;
-  --text:#221A3D;--muted:#5E5873;--line:#DCD6EC;--on-dark:#EDE9F8;--on-dark-2:#B9B2CF;
-  --display:'Fraunces','Fraunces Fallback',Georgia,serif;--sans:'Manrope','Manrope Fallback',Arial,sans-serif;--brand:'Outfit','Manrope',sans-serif;
-  --r-lg:28px;--r-md:18px;--r-sm:12px;--ease:cubic-bezier(.2,.8,.2,1);
+  --white:#fff;--stone:#F1F0ED;--line:#E3E1DC;--ink:#17141F;--muted:#5D5A66;
+  --plum:#3B2C6B;--plum-d:#2A1F4F;--mint:#7ED9C6;
+  --sans:'Hanken Grotesk','Hanken Fallback',Arial,sans-serif;--brand:'Outfit','Hanken Grotesk',sans-serif;
+  --ease:cubic-bezier(.2,.8,.2,1);--pad:clamp(20px,4.5vw,56px)
 }
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--paper);color:var(--text);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+html{scroll-behavior:smooth;scroll-padding-top:80px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--white);color:var(--ink);font:400 18px/1.55 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
 h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0}
 ul,ol{padding:0;list-style:none}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit}
-h1,h2,h3{font-family:var(--display);font-weight:500;letter-spacing:-.02em;line-height:1.05;text-wrap:balance}
-h2{font-size:clamp(34px,4.6vw,60px)}
-h3{font-size:22px;letter-spacing:-.01em;line-height:1.2}
-.wrap{width:min(1200px,100% - 2*clamp(20px,5vw,48px));margin-inline:auto}
-.band{padding:clamp(72px,10vw,128px) 0}
-.dark{background:var(--ink);color:var(--on-dark)}
-.white{background:var(--white)}
-.lede{font-size:clamp(17px,1.5vw,19px);color:var(--muted);max-width:34em}
-.dark .lede{color:var(--on-dark-2)}
-.head{display:grid;grid-template-columns:1.1fr .9fr;gap:24px 64px;align-items:end;margin-bottom:clamp(40px,5vw,64px)}
-.head.stack{grid-template-columns:1fr;gap:18px}.head.stack h2{font-size:clamp(40px,6.2vw,84px);max-width:16ch}
-@media (max-width:860px){.head{grid-template-columns:1fr}}
-:focus-visible{outline:3px solid var(--mint);outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-weight:650;letter-spacing:-.035em;line-height:1;text-wrap:balance}
+h2{font-size:clamp(38px,5vw,68px)}
+h3{font-size:22px;letter-spacing:-.02em;line-height:1.2}
+.wrap{width:min(1280px,100% - 2*var(--pad));margin-inline:auto}
+.band{padding:clamp(80px,11vw,144px) 0}
+.muted{color:var(--muted)}
+:focus-visible{outline:3px solid var(--plum);outline-offset:3px;border-radius:6px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
-/* buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;font:600 16px var(--sans);text-decoration:none;border:0;cursor:pointer;transition:background .2s,color .2s,box-shadow .2s,transform .2s var(--ease)}
-.btn:hover{transform:translateY(-1px)}
-.btn-plum{background:var(--plum);color:#fff}.btn-plum:hover{background:var(--plum-2)}
-.btn-mint{background:var(--mint);color:var(--ink)}.btn-mint:hover{background:#97E3D3}
-.btn-light{background:#fff;color:var(--ink)}
-.btn-line{background:transparent;color:var(--text);box-shadow:inset 0 0 0 1.5px currentColor}
-.dark .btn-line,.hero .btn-line{color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.45)}
-.hero .btn-line:hover,.dark .btn-line:hover{box-shadow:inset 0 0 0 1.5px #fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font:600 16.5px var(--sans);text-decoration:none;border:0;cursor:pointer;transition:background .2s,color .2s,box-shadow .2s}
+.btn-plum{background:var(--plum);color:#fff}.btn-plum:hover{background:var(--plum-d)}
+.btn-ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}.btn-ghost:hover{background:var(--ink);color:#fff}
+.btn-white{background:#fff;color:var(--ink)}.btn-white:hover{background:var(--mint)}
+.btn-line-w{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.4)}.btn-line-w:hover{box-shadow:inset 0 0 0 1.5px #fff}
 
-/* header */
-header.site{position:fixed;inset:0 0 auto;z-index:50;background:var(--ink);transition:background .25s,box-shadow .25s}
-header.site.scrolled{background:rgba(241,238,250,.97);box-shadow:0 1px 0 var(--line)}
-.nav{display:flex;align-items:center;gap:24px;height:72px}
-.logo{display:flex;align-items:center;gap:10px;font:600 22px var(--brand);letter-spacing:-.03em;text-decoration:none;color:#fff;transition:color .25s}
-.logo small{font:500 15px var(--sans);letter-spacing:0;opacity:.7}
-.scrolled .logo{color:var(--ink)}
-.nav ul{display:flex;gap:28px;margin-left:auto;font-size:15.5px;font-weight:500}
-.nav ul a{text-decoration:none;color:var(--on-dark);transition:color .25s}
-.scrolled .nav ul a{color:var(--text)}
-.nav ul a:hover{text-decoration:underline;text-underline-offset:5px}
-.nav .btn{min-height:42px;padding:0 18px;font-size:15px}
-header.site:not(.scrolled) .nav .btn{background:var(--mint);color:var(--ink)}
-@media (max-width:860px){.nav ul{display:none}.nav .btn{margin-left:auto}.logo small{display:none}}
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);transition:box-shadow .25s}
+header.site.scrolled{box-shadow:0 1px 0 var(--line)}
+.nav{display:flex;align-items:center;gap:28px;height:76px}
+.logo{display:flex;align-items:center;gap:10px;font:600 23px var(--brand);letter-spacing:-.03em;text-decoration:none}
+.nav ul{display:flex;gap:30px;margin-left:auto;font-size:16px;font-weight:500}
+.nav ul a{text-decoration:none;color:var(--muted)}.nav ul a:hover{color:var(--ink)}
+.nav .btn{min-height:44px;padding:0 20px;font-size:15.5px}
+@media (max-width:900px){.nav ul{display:none}.nav .btn{margin-left:auto}}
+@media (max-width:420px){.nav .btn{padding:0 14px;font-size:14.5px}}
 
-/* hero */
-.hero{background:var(--ink);color:#fff;padding:clamp(120px,14vw,168px) 0 0;position:relative;overflow:hidden}
-.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:40px 56px;align-items:center}
-.hero h1{font-family:'Fraunces','Fraunces Display Fallback',Georgia,serif;font-size:clamp(46px,7.2vw,100px);letter-spacing:-.035em;line-height:.98;font-variation-settings:"SOFT" 100}
-.hero h1 .ln{display:block;animation:rise .7s var(--ease) both}
-.hero h1 em{font-style:italic;color:var(--mint)}
-.hero h1 .ln:nth-of-type(2){animation-delay:.07s}.hero h1 .ln:nth-of-type(3){animation-delay:.14s}
-.hero .lede{margin-top:28px;color:var(--on-dark-2);animation:rise .7s var(--ease) .2s both}
-.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px;animation:rise .7s var(--ease) .26s both}
-.fine{margin-top:18px;font-size:15px;color:var(--on-dark-2)}
-@keyframes rise{from{opacity:0;transform:translateY(22px)}}
-.works{position:relative;z-index:1;display:flex;flex-wrap:wrap;align-items:center;gap:12px 32px;margin-top:clamp(56px,7vw,88px);padding:26px 0 30px;border-top:1px solid rgba(255,255,255,.12)}
-.works p{font-size:14.5px;color:var(--on-dark-2)}
-.works ul{display:flex;flex-wrap:wrap;gap:8px 28px;font:600 18px var(--brand);letter-spacing:-.02em;color:#D9D3EC}
-@media (max-width:900px){.hero-grid{grid-template-columns:1fr}}
+.hero{padding:clamp(40px,6vw,72px) 0 clamp(72px,8vw,104px)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(320px,.65fr);gap:48px clamp(40px,6vw,96px);align-items:center}
+.hero h1{font-size:clamp(54px,8.2vw,128px);letter-spacing:-.055em;line-height:.9;font-weight:680}
+.price-line{margin-top:clamp(24px,3vw,36px);font-size:clamp(22px,2.2vw,30px);font-weight:600;letter-spacing:-.02em;line-height:1.2}
+.price-line span{color:var(--muted);font-weight:500}
+.hero .lede{margin-top:18px;max-width:31em;font-size:clamp(17px,1.4vw,19px);color:var(--muted)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.hero h1,.price-line,.hero .lede,.hero .ctas{animation:rise .8s var(--ease) both}
+.price-line{animation-delay:.08s}.hero .lede{animation-delay:.14s}.hero .ctas{animation-delay:.2s}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}}
+@media (max-width:960px){.hero-grid{grid-template-columns:1fr}}
 
-/* phone switcher: one phone, four kinds of business */
-.stage{position:relative;display:grid;justify-items:center;gap:18px;padding-bottom:28px;animation:fade .8s var(--ease) .15s both}
-@keyframes fade{from{opacity:0;transform:translateY(14px) scale(.98)}}
-.stage::before{content:"";position:absolute;width:min(460px,98%);aspect-ratio:1;top:42%;left:50%;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle at 50% 40%,#3A2E66,var(--ink-2) 70%)}
-.phone{position:relative;width:286px;height:540px;border-radius:46px;background:#0F0B1F;padding:11px;box-shadow:0 24px 40px -16px rgba(0,0,0,.6),inset 0 0 0 1.5px #3A3260}
-.screen{position:relative;height:100%;border-radius:36px;overflow:hidden;background:#fff}
-.notch{position:absolute;z-index:3;left:50%;top:0;transform:translateX(-50%);width:92px;height:22px;border-radius:0 0 14px 14px;background:#0F0B1F}
-.biz{position:absolute;inset:0;opacity:0;transition:opacity .45s var(--ease);display:flex;flex-direction:column}
-.biz.show{opacity:1}
-.biz:not(.show){visibility:hidden;transition:opacity .45s var(--ease),visibility 0s .45s}
-.biz .url{margin:32px 14px 0;padding:6px;border-radius:9px;font-size:11px;text-align:center;background:rgba(0,0,0,.06)}
-.biz .bn{padding:14px 18px 0;font-weight:700;font-size:15px;display:flex;align-items:center;gap:8px}
-.biz .bn i{width:22px;height:22px;border-radius:7px;display:block}
-.biz h4{margin:18px 18px 0;font-size:27px;line-height:1.05;letter-spacing:-.02em;font-weight:600}
-.biz .s{margin:10px 18px 0;font-size:12.5px;line-height:1.45;opacity:.75}
-.biz .card{margin:auto 12px 12px;border-radius:20px;background:#fff;color:#111;padding:14px;box-shadow:0 10px 24px -12px rgba(0,0,0,.35)}
-.biz .card p{font-weight:700;font-size:13.5px;margin-bottom:8px}
-.biz .row{display:flex;justify-content:space-between;padding:9px 11px;border:1.5px solid #E4E4E4;border-radius:11px;font-size:12.5px;font-weight:600;margin-bottom:6px}
-.biz .row small{font-weight:500;color:#666}
-.biz .row.on{border-color:currentColor}
-.biz .go{display:block;margin-top:8px;padding:11px;border-radius:999px;text-align:center;font-weight:700;font-size:13px;color:#fff}
-.b1{background:#0E2438;color:#fff}.b1 .bn i{background:#F26B1D}.b1 h4{font-family:'Fraunces',Georgia,serif}.b1 .go{background:#F26B1D}.b1 .row.on{color:#F26B1D}
-.b2{background:#F7EFE2;color:#2A211B}.b2 .bn i{background:#C8432B;border-radius:50%}.b2 h4{font-family:'Fraunces',Georgia,serif}.b2 .go{background:#C8432B}.b2 .row.on{color:#C8432B}
-.b3{background:#E3F4F1;color:#0B4F4A}.b3 .bn i{background:#0B4F4A}.b3 .go{background:#0F766E}.b3 .row.on{color:#0F766E}
-.b4{background:#FAF6F1;color:#1C1A17}.b4 .bn i{background:#A9B89A;border-radius:50%}.b4 h4{font-family:'Fraunces',Georgia,serif;font-style:italic;font-weight:500}.b4 .go{background:#1C1A17}.b4 .row.on{color:#1C1A17}
-.picker{position:relative;z-index:1;display:flex;flex-wrap:wrap;justify-content:center;gap:6px;padding:5px;border-radius:999px;background:rgba(255,255,255,.07);box-shadow:inset 0 0 0 1px rgba(255,255,255,.1)}
-.picker button{border:0;background:none;color:var(--on-dark-2);font:600 13.5px var(--sans);padding:8px 13px;border-radius:999px;cursor:pointer;transition:background .2s,color .2s}
-.picker button[aria-pressed="true"]{background:#fff;color:var(--ink)}
-.badge{position:absolute;z-index:2;left:max(0px,calc(50% - 345px));top:66%;display:flex;gap:10px;align-items:center;padding:11px 15px;border-radius:16px;background:#fff;color:var(--ink);font-size:13px;line-height:1.35;box-shadow:0 10px 22px -10px rgba(0,0,0,.5);transition:opacity .3s,transform .45s cubic-bezier(.2,1.4,.4,1)}
-.badge.hide{opacity:0;transform:translateY(10px) scale(.95)}
-.badge .dot{flex:none;width:10px;height:10px;border-radius:50%;background:#2F7A63;box-shadow:0 0 0 4px var(--mint-wash)}
-@media (max-width:520px){.badge{left:0;top:auto;bottom:70px}}
+.live{display:grid;justify-items:center;gap:16px;animation:rise .9s var(--ease) .25s both}
+.phone{position:relative;width:300px;height:620px;padding:10px;border-radius:50px;background:var(--ink);box-shadow:0 30px 60px -30px rgba(23,20,31,.55),0 0 0 1px rgba(23,20,31,.08)}
+.phone::before{content:"";position:absolute;z-index:2;left:50%;top:20px;transform:translateX(-50%);width:78px;height:20px;border-radius:999px;background:#000}
+.screen{position:relative;width:280px;height:600px;border-radius:40px;overflow:hidden;background:#000}
+.screen iframe{position:absolute;top:40px;left:0;width:390px;height:780px;border:0;transform:scale(.718);transform-origin:0 0;background:#fff}
+.tabs{display:flex;gap:4px;padding:4px;border-radius:999px;background:var(--stone)}
+.tabs button{border:0;background:none;color:var(--muted);font:600 14.5px var(--sans);padding:9px 15px;border-radius:999px;cursor:pointer;transition:background .2s,color .2s}
+.tabs button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.tabs button:hover:not([aria-pressed="true"]){color:var(--ink)}
+.livecap{display:flex;align-items:center;gap:9px;font-size:14.5px;color:var(--muted)}
+.livecap i{width:9px;height:9px;border-radius:50%;background:#2F9E83;box-shadow:0 0 0 4px rgba(126,217,198,.35)}
+@media (max-width:400px){.tabs button{padding:9px 11px;font-size:13.5px}}
 
-/* who we build for */
-.for{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.for li{display:flex;align-items:center;gap:14px;padding:18px 20px;border-radius:var(--r-md);background:var(--white);box-shadow:inset 0 0 0 1px var(--line);font-weight:600;font-size:16px}
-.for svg{flex:none;width:40px;height:40px;padding:9px;border-radius:12px;background:var(--paper);stroke:var(--plum);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.for small{display:block;font-weight:500;font-size:13.5px;color:var(--muted)}
-@media (max-width:960px){.for{grid-template-columns:1fr 1fr}}@media (max-width:520px){.for{grid-template-columns:1fr}}
+.showroom{background:var(--stone);padding:clamp(64px,8vw,104px) 0}
+.rail-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px 40px;margin-bottom:clamp(32px,4vw,48px)}
+.rail-head p{max-width:30em;color:var(--muted)}
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:min(78vw,700px);gap:clamp(16px,2vw,28px);overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:max(var(--pad),calc((100vw - 1280px)/2));padding:0 var(--pad) 18px max(var(--pad),calc((100vw - 1280px)/2));scrollbar-width:thin;scrollbar-color:#C9C6BF transparent}
+.rail a{scroll-snap-align:start;text-decoration:none;display:grid;gap:16px}
+.frame{border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 1px 0 rgba(23,20,31,.06),0 24px 44px -28px rgba(23,20,31,.35);transition:transform .35s var(--ease)}
+.rail a:hover .frame{transform:translateY(-4px)}
+.frame .bar{display:flex;align-items:center;gap:6px;height:30px;padding:0 12px;background:#fff;border-bottom:1px solid var(--line);font-size:12px;color:var(--muted)}
+.frame .bar i{width:9px;height:9px;border-radius:50%;background:var(--line)}
+.frame .bar span{margin:0 auto;padding-right:40px}
+.cap{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.cap b{font-size:20px;font-weight:650;letter-spacing:-.02em}
+.cap span{color:var(--muted);font-size:15.5px}
+.cap u{text-decoration:none;font-weight:600;font-size:15.5px;color:var(--plum);white-space:nowrap}
+.rail a:hover u{text-decoration:underline;text-underline-offset:4px}
+.note{margin-top:22px;font-size:14px;color:var(--muted)}
 
-/* compare */
-.flows{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.flow{border-radius:var(--r-lg);padding:clamp(24px,3vw,36px)}
-.flow.bad{background:var(--white);box-shadow:inset 0 0 0 1px var(--line)}
-.flow.good{background:var(--ink);color:var(--on-dark)}
-.flow h3{margin-bottom:18px}
-.flow ul{display:grid;gap:10px}
-.flow li{display:grid;grid-template-columns:24px 1fr;gap:12px;align-items:start;padding:14px 16px;border-radius:var(--r-md);background:var(--paper);font-size:15.5px}
-.flow.good li{background:rgba(255,255,255,.06)}
-.flow li::before{content:"";width:22px;height:22px;margin-top:1px;border-radius:50%;background:#F6D6DF url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Cpath d='M7.5 7.5l7 7M14.5 7.5l-7 7' stroke='%23B03A5B' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center/22px no-repeat}
-.flow.good li::before{background:var(--mint) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Cpath d='M6.5 11.5l3 3 6-7' fill='none' stroke='%23221A3D' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E") center/22px no-repeat}
-.flow li b{display:block}
-@media (max-width:860px){.flows{grid-template-columns:1fr}}
+.why h2{font-size:clamp(32px,3.9vw,54px);max-width:22ch;line-height:1.05}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:28px clamp(28px,4vw,56px);margin-top:clamp(48px,6vw,80px)}
+.three div{border-top:2px solid var(--ink);padding-top:22px}
+.three h3{margin-bottom:10px}
+.three p{color:var(--muted);font-size:17px}
+@media (max-width:860px){.three{grid-template-columns:1fr}}
 
-/* work grid */
-.grid4{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,32px)}
-.demo{display:flex;flex-direction:column;text-decoration:none;color:inherit;border-radius:var(--r-lg);background:var(--paper);padding:clamp(16px,2vw,22px);transition:transform .3s var(--ease),box-shadow .3s}
-.demo:hover{transform:translateY(-3px);box-shadow:0 0 0 1.5px var(--plum)}
-.demo .shot{position:relative;padding:0 26px 26px 0}
-.browser{border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 12px 26px -16px rgba(34,26,61,.4),0 0 0 1px rgba(34,26,61,.08)}
-.browser .top{display:flex;align-items:center;gap:6px;height:30px;padding:0 12px;background:#ECE9F4;font-size:11.5px;color:var(--muted)}
-.browser .top i{width:8px;height:8px;border-radius:50%;background:#D3CDE3}
-.browser .top span{margin-left:10px}
-.mob{position:absolute;right:0;bottom:0;width:22%;border-radius:18px;overflow:hidden;border:5px solid #0F0B1F;box-shadow:0 12px 22px -10px rgba(34,26,61,.55);background:#0F0B1F}
-.demo .meta{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:10px 20px;padding:18px 6px 4px}
-.kind{font-size:14px;font-weight:700;color:var(--plum)}
-.demo h3{font-size:clamp(24px,2.4vw,30px);margin-top:4px}
-.demo p.d{width:100%;color:var(--muted);font-size:15.5px}
-.try{font-weight:700;font-size:15px;color:var(--plum);white-space:nowrap}
-.try::after{content:" →";transition:margin .2s}.demo:hover .try::after{margin-left:4px}
-.note{font-size:14px;color:var(--muted);margin-top:28px}
-@media (max-width:860px){.grid4{grid-template-columns:1fr}}
+.who{border-top:1px solid var(--line)}
+.who-grid{display:grid;grid-template-columns:.6fr 1.4fr;gap:28px clamp(40px,6vw,96px);align-items:start}
+.who-grid>p:first-child{color:var(--muted);max-width:22em;padding-top:10px}
+.kinds{font-size:clamp(28px,3.4vw,46px);font-weight:600;letter-spacing:-.035em;line-height:1.18}
+.kinds span{color:#8F8C99}
+@media (max-width:860px){.who-grid{grid-template-columns:1fr}}
 
-/* included */
-.rows{border-top:1.5px solid var(--ink)}
-.rows>div{display:grid;grid-template-columns:minmax(220px,.8fr) 2fr;gap:6px 40px;padding:22px 0;border-bottom:1px solid var(--line)}
-.rows dt{font:500 21px/1.25 var(--display);letter-spacing:-.01em}
-.rows dd{color:var(--muted)}
-@media (max-width:760px){.rows>div{grid-template-columns:1fr}}
+.pricing{background:var(--plum);color:#fff}
+.price-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px clamp(40px,7vw,112px);align-items:start}
+.pricing h2{font-size:clamp(34px,4vw,54px);max-width:12ch}
+.big{font-size:clamp(120px,17vw,240px);font-weight:700;letter-spacing:-.07em;line-height:.8;margin:clamp(28px,4vw,48px) 0 20px -.04em}
+.big small{font-size:clamp(18px,1.5vw,22px);font-weight:500;letter-spacing:0;margin-left:10px;color:#D6D0EA}
+.pricing .terms{color:#D6D0EA;max-width:26em}
+.incl{display:grid;grid-template-columns:1fr 1fr;gap:0 32px;border-top:1px solid rgba(255,255,255,.22)}
+.incl li{display:grid;grid-template-columns:22px 1fr;gap:12px;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.22);font-size:17px}
+.incl li::before{content:"";width:20px;height:20px;margin-top:2px;border-radius:50%;background:var(--mint) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-7' fill='none' stroke='%2317141F' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center/20px no-repeat}
+.care{margin-top:28px;padding:22px 24px;border-radius:18px;background:var(--plum-d)}
+.care b{font-size:20px;letter-spacing:-.02em}
+.care p{color:#D6D0EA;font-size:16px;max-width:34em;margin-top:4px}
+.price-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.promise{margin-top:18px;font-size:15px;color:#D6D0EA}
+@media (max-width:900px){.price-grid{grid-template-columns:1fr}.incl{grid-template-columns:1fr}}
 
-/* process */
-.proc{display:grid;grid-template-columns:1fr 1fr;gap:48px clamp(48px,7vw,112px);align-items:start}
-.proc-lead{position:sticky;top:120px}
-.days{font:500 clamp(140px,19vw,280px)/.8 var(--display);letter-spacing:-.06em;color:#fff;font-variation-settings:"SOFT" 100;margin:0 0 28px -.04em}
-.days small{font:600 clamp(18px,1.6vw,22px) var(--sans);letter-spacing:0;color:var(--on-dark-2);margin-left:14px;vertical-align:top;position:relative;top:.6em}
-.proc-lead h2{max-width:13ch}
-.proc-lead .lede{margin-top:20px}
-.steps{position:relative;display:grid;padding-left:40px}
-.steps::before{content:"";position:absolute;left:8px;top:14px;bottom:14px;width:1px;background:rgba(255,255,255,.2)}
-.steps li{position:relative;padding:0 0 clamp(36px,4vw,52px)}
-.steps li:last-child{padding-bottom:0}
-.steps li::before{content:"";position:absolute;left:-40px;top:6px;width:17px;height:17px;border-radius:50%;background:var(--ink);box-shadow:inset 0 0 0 2px var(--mint)}
-.steps li:last-child::before{background:var(--mint)}
-.when{font-size:14px;font-weight:700;color:var(--mint);margin-bottom:6px}
-.steps h3{font-size:clamp(24px,2.4vw,30px);margin-bottom:8px;color:#fff}
-.steps p{font-size:16px;color:var(--on-dark-2);max-width:40ch}
-@media (max-width:860px){.proc{grid-template-columns:1fr}.proc-lead{position:static}}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:28px clamp(20px,3vw,40px);margin-top:clamp(44px,5vw,64px)}
+.steps li{position:relative;padding-top:30px}
+.steps li::before{content:"";position:absolute;top:6px;left:0;right:calc(-1 * clamp(20px,3vw,40px));height:2px;background:var(--line)}
+.steps li:last-child::before{right:0}
+.steps li::after{content:"";position:absolute;top:0;left:0;width:14px;height:14px;border-radius:50%;background:var(--white);box-shadow:inset 0 0 0 3px var(--plum)}
+.steps li:last-child::after{background:var(--plum)}
+.when{font-size:15px;font-weight:600;color:var(--plum);margin-bottom:8px}
+.steps h3{margin-bottom:8px}
+.steps p{color:var(--muted);font-size:16.5px}
+@media (max-width:900px){.steps{grid-template-columns:1fr 1fr}.steps li::before{display:none}}@media (max-width:540px){.steps{grid-template-columns:1fr}}
 
-/* pricing */
-.prices{display:grid;grid-template-columns:1.25fr .75fr;gap:20px}
-.price{border-radius:var(--r-lg);padding:clamp(28px,3.4vw,44px);background:var(--white);box-shadow:inset 0 0 0 1px var(--line);display:flex;flex-direction:column}
-.price.main{background:var(--plum);color:#fff;box-shadow:none}
-.price .amt{font:500 clamp(64px,8vw,112px)/.9 var(--display);letter-spacing:-.045em;margin:18px 0 12px;font-variation-settings:"SOFT" 100}
-.price .amt small{font:500 18px var(--sans);letter-spacing:0;color:var(--muted)}
-.price.main .amt small,.price.main .terms{color:#D3CCEA}
-.terms{font-size:15.5px;color:var(--muted)}
-.price ul{display:grid;gap:10px;margin:24px 0 30px;font-size:15.5px}
-.price.main ul{grid-template-columns:1fr 1fr;gap:10px 24px}
-.price li{display:grid;grid-template-columns:20px 1fr;gap:10px}
-.price li::before{content:"";width:18px;height:18px;margin-top:3px;border-radius:50%;background:var(--mint-wash) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M5 9.5l2.6 2.6L13 6.5' fill='none' stroke='%232F7A63' stroke-width='2'/%3E%3C/svg%3E") center/18px no-repeat}
-.price.main li::before{background-color:var(--mint)}
-.price .btn{margin-top:auto;align-self:flex-start}
-.extras{display:grid;grid-template-columns:1fr 1fr;gap:24px 48px;margin-top:clamp(40px,5vw,56px)}
-.extras h3{font-size:19px;margin-bottom:8px}
-.extras p{font-size:15.5px;color:var(--muted)}
-@media (max-width:860px){.prices,.extras,.price.main ul{grid-template-columns:1fr}}
-
-/* about + faq */
-.af{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px 72px}
-.about p{color:var(--muted);margin-top:18px}
-.facts{margin-top:28px;border-top:1px solid var(--line)}
-.facts div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.af{display:grid;grid-template-columns:.85fr 1.15fr;gap:48px clamp(40px,7vw,112px)}
+.about p{color:var(--muted);margin-top:18px;max-width:30em}
+.facts{margin-top:32px;border-top:1px solid var(--line)}
+.facts div{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--line);font-size:16px}
 .facts span:first-child{color:var(--muted)}.facts span:last-child{text-align:right;font-weight:600}
 details{border-bottom:1px solid var(--line)}
-details:first-of-type{border-top:1.5px solid var(--ink)}
-summary{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;cursor:pointer;list-style:none;font:500 19px/1.3 var(--display);letter-spacing:-.01em}
+details:first-of-type{border-top:2px solid var(--ink)}
+summary{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0;cursor:pointer;list-style:none;font-size:20px;font-weight:600;letter-spacing:-.02em}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"";flex:none;width:12px;height:12px;border-right:2px solid var(--plum);border-bottom:2px solid var(--plum);transform:rotate(45deg) translate(-3px,-3px);transition:transform .25s var(--ease)}
+summary::after{content:"";flex:none;width:11px;height:11px;border-right:2px solid var(--ink);border-bottom:2px solid var(--ink);transform:rotate(45deg) translate(-3px,-3px);transition:transform .25s var(--ease)}
 details[open] summary::after{transform:rotate(225deg)}
-details p{padding:0 0 22px;color:var(--muted);max-width:38em}
+details p{padding:0 0 24px;color:var(--muted);max-width:36em}
 @media (max-width:900px){.af{grid-template-columns:1fr}}
 
-/* contact */
-.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px 72px;align-items:start}
-.contact-grid h2{font-size:clamp(38px,5vw,64px)}
-.contact-grid .lede{margin-top:20px}
-.crow{display:grid;gap:6px;padding:22px 0;border-bottom:1px solid rgba(255,255,255,.14)}
-.crow:first-child{padding-top:0}
-.clabel{font-size:14px;font-weight:600;color:var(--on-dark-2)}
-.cval{font:500 clamp(19px,1.8vw,24px) var(--display);color:#fff;overflow-wrap:break-word}
-.cacts{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:8px}
-.clink{color:#fff;font-weight:600;text-underline-offset:4px}.clink:hover{color:var(--mint)}
-.cnote{margin-top:18px;font-size:14.5px;color:var(--on-dark-2)}
-.toast{min-height:1.4em;margin-top:8px;font-size:14px;font-weight:600;color:var(--mint)}
-@media (max-width:860px){.contact-grid{grid-template-columns:1fr}}
+.contact{background:var(--ink);color:#fff}
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px clamp(40px,7vw,112px);align-items:end}
+.contact h2{font-size:clamp(44px,6.4vw,96px);letter-spacing:-.05em;line-height:.92}
+.contact .lede{margin-top:24px;color:#BDB9C8;max-width:30em}
+.contact .ctas{margin-top:32px}
+.crow{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 20px;padding:20px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+.crow:first-child{border-top:1px solid rgba(255,255,255,.14)}
+.crow p{font-size:14.5px;color:#BDB9C8}
+.crow b{display:block;font-size:20px;font-weight:600;letter-spacing:-.01em;color:#fff;overflow-wrap:anywhere}
+.cacts{display:flex;gap:16px;align-items:center}
+.clink{background:none;border:0;padding:0;font:600 15.5px var(--sans);color:#fff;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.clink:hover{color:var(--mint)}
+.toast{min-height:1.4em;margin-top:12px;font-size:14px;font-weight:600;color:var(--mint)}
+@media (max-width:900px){.contact-grid{grid-template-columns:1fr}}
 
-/* footer */
-footer{padding:56px 0 0;overflow:hidden}
-.fcols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px;padding-bottom:36px;border-bottom:1px solid var(--line);font-size:15.5px}
-.fcols ul{display:grid;gap:8px}
-.fcols a{text-decoration:none}.fcols a:hover{color:var(--plum);text-decoration:underline}
-.bigmark{display:block;width:100%;height:auto;margin:28px 0 -4px}
-.bigmark text{font:600 260px var(--brand);letter-spacing:-.05em;fill:#E3DDF3}
-@media (max-width:760px){.fcols{grid-template-columns:1fr}}
+footer{background:var(--ink);color:#BDB9C8;font-size:15px}
+.fbar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px 32px;padding:28px 0 36px;border-top:1px solid rgba(255,255,255,.14)}
+.fbar ul{display:flex;flex-wrap:wrap;gap:8px 24px}
+.fbar a{text-decoration:none}.fbar a:hover{color:#fff;text-decoration:underline}
 .mbar{display:none}
 @media (max-width:760px){
-  .mbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:40;justify-content:center;align-items:center;min-height:54px;border-radius:999px;background:var(--plum);color:#fff;font-weight:600;text-decoration:none;box-shadow:0 8px 18px -8px rgba(34,26,61,.55);transform:translateY(160%);transition:transform .35s var(--ease)}
+  .mbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:40;justify-content:center;align-items:center;min-height:54px;border-radius:999px;background:var(--plum);color:#fff;font-weight:600;text-decoration:none;box-shadow:0 10px 22px -10px rgba(23,20,31,.6);transform:translateY(160%);transition:transform .35s var(--ease)}
   .mbar.show{transform:none}
   footer{padding-bottom:84px}
 }
@@ -271,20 +195,17 @@ footer{padding:56px 0 0;overflow:hidden}
 </style>
 </head>
 <body>
-<div id="topSentinel" aria-hidden="true" style="position:absolute;top:0;left:0;width:1px;height:40px;pointer-events:none"></div>
+<div id="topSentinel" aria-hidden="true" style="position:absolute;top:0;left:0;width:1px;height:20px;pointer-events:none"></div>
 <header class="site" id="hdr">
   <div class="wrap nav">
-    <a class="logo" href="#top" aria-label="Kelvane Studio home">
-      <svg width="32" height="32" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#3B2C6B"/><path d="M22 16v32" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M44 16L24 33" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M29 36l7 8 14-18" stroke="#7ED9C6" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
-      Kelvane <small>Studio</small>
-    </a>
+    <a class="logo" href="#top" aria-label="Kelvane Studio home"><svg width="32" height="32" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#3B2C6B"/><path d="M22 16v32" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M44 16L24 33" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M29 36l7 8 14-18" stroke="#7ED9C6" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>Kelvane</a>
     <ul>
-      <li><a href="#work">Work</a></li>
-      <li><a href="#included">What's included</a></li>
+      <li><a href="#work">Sample sites</a></li>
       <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#process">How it works</a></li>
       <li><a href="#faq">FAQ</a></li>
     </ul>
-    <a class="btn btn-plum" href="#contact">Free site review</a>
+    <a class="btn btn-plum" href="#contact">Book a call</a>
   </div>
 </header>
 
@@ -292,225 +213,145 @@ footer{padding:56px 0 0;overflow:hidden}
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <h1><span class="sr">Websites that bring in customers.</span><span class="ln" aria-hidden="true">Websites that</span><span class="ln" aria-hidden="true">bring in</span><span class="ln" aria-hidden="true"><em>customers.</em></span></h1>
-      <p class="lede">We design and build websites for small businesses across the US. Fast on a phone, clear prices, and one obvious next step, whether that's booking, ordering, calling or asking for a quote.</p>
+      <h1>Websites that bring in customers.</h1>
+      <p class="price-line">$500 for the whole site. <span>Live in 21 days.</span></p>
+      <p class="lede">Custom websites for small businesses across the US. Fast on a phone, prices on the page, and one clear button for booking, ordering, calling or asking for a quote.</p>
       <div class="ctas">
-        <a class="btn btn-mint" href="#contact">Get a free site review</a>
-        <a class="btn btn-line" href="#work">See the sample sites</a>
-      </div>
-      <p class="fine">$500 for the whole site. Live in 21 days.</p>
-    </div>
-
-    <div class="stage">
-      <div class="phone" aria-hidden="true">
-        <div class="screen">
-          <div class="notch"></div>
-          <div class="biz b1 show"><p class="url">ridgelineplumbing.com</p><p class="bn"><i></i>Ridgeline Plumbing</p><h4>Fixed today. Priced before we start.</h4><p class="s">Plumbing, heating and AC across Denver.</p>
-            <div class="card"><p>What's going on?</p><div class="row on">Clogged drain<small>from $149</small></div><div class="row">No hot water<small>from $219</small></div><span class="go">Get my price</span></div></div>
-          <div class="biz b2"><p class="url">saltboxcafe.com</p><p class="bn"><i></i>Saltbox Café</p><h4>Good coffee, no line.</h4><p class="s">Order ahead, pick it up by the door.</p>
-            <div class="card"><p>Your order</p><div class="row on">1 × Latte<small>$5.50</small></div><div class="row">1 × Egg biscuit<small>$9</small></div><span class="go">Pay $14.50</span></div></div>
-          <div class="biz b3"><p class="url">brightwaterdental.com</p><p class="bn"><i></i>Brightwater Dental</p><h4>A dentist that fits your calendar.</h4><p class="s">New patients welcome. Insurance checked for you.</p>
-            <div class="card"><p>Thursday 18</p><div class="row on">9:00 am<small>Cleaning</small></div><div class="row">1:00 pm<small>Open</small></div><span class="go">Confirm appointment</span></div></div>
-          <div class="biz b4"><p class="url">juniperandco.com</p><p class="bn"><i></i>Juniper &amp; Co.</p><h4>Hair that feels like you, again.</h4><p class="s">Cuts and color in East Nashville.</p>
-            <div class="card"><p>Balayage with Maya</p><div class="row on">Fri 19, 2:00 pm<small>from $210</small></div><div class="row">Due today<small>$20</small></div><span class="go">Pay $20 deposit</span></div></div>
-        </div>
-      </div>
-      <div class="badge" id="badge" aria-live="polite"><span class="dot"></span><span id="badgeText"><b>New request: clogged drain</b><br>Tue, 10–12 window</span></div>
-      <div class="picker" role="group" aria-label="Show a sample site">
-        <button type="button" aria-pressed="true">Plumber</button><button type="button" aria-pressed="false">Café</button><button type="button" aria-pressed="false">Dentist</button><button type="button" aria-pressed="false">Salon</button>
+        <a class="btn btn-plum" href="#contact">Book a 15-minute call</a>
+        <a class="btn btn-ghost" href="#work">See the sample sites</a>
       </div>
     </div>
-  </div>
-  <div class="wrap works">
-    <p>Works with the tools you already use</p>
-    <ul><li>Square</li><li>Toast</li><li>Vagaro</li><li>Housecall Pro</li><li>Calendly</li><li>Google Business</li></ul>
+    <div class="live">
+      <div class="phone"><div class="screen"><iframe id="liveFrame" src="demos/ridgeline/?embed" title="Sample site: Ridgeline Plumbing. You can use it."></iframe></div></div>
+      <div class="tabs" role="group" aria-label="Choose a sample site">
+        <button type="button" aria-pressed="true" data-src="demos/ridgeline/?embed" data-name="Ridgeline Plumbing">Plumber</button>
+        <button type="button" aria-pressed="false" data-src="demos/saltbox/?embed" data-name="Saltbox Café">Café</button>
+        <button type="button" aria-pressed="false" data-src="demos/brightwater/?embed" data-name="Brightwater Dental">Dentist</button>
+        <button type="button" aria-pressed="false" data-src="demos/juniper/?embed" data-name="Juniper and Co.">Salon</button>
+      </div>
+      <p class="livecap"><i aria-hidden="true"></i>A working sample. Try booking something.</p>
+    </div>
   </div>
 </section>
 
-<section class="band" id="for">
+<section class="showroom" id="work">
+  <div class="wrap rail-head">
+    <h2>Four sample sites, built the way yours would be.</h2>
+    <p>Concept projects for fictional businesses, each built around the one thing its customers come to do. Open one on your phone and try it. Nothing is charged.</p>
+  </div>
+  <div class="rail" tabindex="0" aria-label="Sample sites, scroll sideways">
+    <a href="demos/ridgeline/">
+      <div class="frame"><div class="bar"><i></i><i></i><i></i><span>ridgelineplumbing.com</span></div><img src="img/ridgeline-desktop.webp" width="960" height="600" alt="Ridgeline Plumbing sample site, a navy page with a price finder next to the headline" loading="lazy" decoding="async"></div>
+      <div class="cap"><div><b>Ridgeline Plumbing</b><br><span>Home services, Denver</span></div><u>Get a price</u></div>
+    </a>
+    <a href="demos/saltbox/">
+      <div class="frame"><div class="bar"><i></i><i></i><i></i><span>saltboxcafe.com</span></div><img src="img/saltbox-desktop.webp" width="960" height="600" alt="Saltbox Café sample site, a cream page with the menu and an order-ahead panel" loading="lazy" decoding="async"></div>
+      <div class="cap"><div><b>Saltbox Café</b><br><span>Café, Portland</span></div><u>Order ahead</u></div>
+    </a>
+    <a href="demos/brightwater/">
+      <div class="frame"><div class="bar"><i></i><i></i><i></i><span>brightwaterdental.com</span></div><img src="img/brightwater-desktop.webp" width="960" height="600" alt="Brightwater Dental sample site, a soft teal page with appointment booking" loading="lazy" decoding="async"></div>
+      <div class="cap"><div><b>Brightwater Dental</b><br><span>Dental office, Raleigh</span></div><u>Book a visit</u></div>
+    </a>
+    <a href="demos/juniper/">
+      <div class="frame"><div class="bar"><i></i><i></i><i></i><span>juniperandco.com</span></div><img src="img/juniper-desktop.webp" width="960" height="600" alt="Juniper and Co. sample site, an editorial salon page with booking by stylist" loading="lazy" decoding="async"></div>
+      <div class="cap"><div><b>Juniper &amp; Co.</b><br><span>Hair salon, Nashville</span></div><u>Book a stylist</u></div>
+    </a>
+  </div>
+  <p class="wrap note">Names, prices and reviews on the sample sites are examples.</p>
+</section>
+
+<section class="band why">
   <div class="wrap">
-    <div class="head">
-      <h2>Built for businesses people visit, call or book.</h2>
-      <p class="lede">If customers look you up on their phone before they choose, your website is doing the selling. We make sure it does it well.</p>
+    <h2>Most small-business sites are slow on a phone, hide their prices and make people hunt for the next step. Ours are built the other way around.</h2>
+    <div class="three">
+      <div><h3>About a second to load</h3><p>Our sample sites load in about one second on a phone and score 100 on Google's speed test. Slow sites send people back to search.</p></div>
+      <div><h3>Prices on the page</h3><p>People choose the business that answers their questions first. We write your services, prices and policies in plain English.</p></div>
+      <div><h3>One clear button</h3><p>Book, order, call or get a quote, right on your own site and connected to the tools you already use.</p></div>
     </div>
-    <ul class="for">
-      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6.5a4 4 0 0 0-5 5L4 17l3 3 5.5-5.5a4 4 0 0 0 5-5l-2.5 2.5-2.5-.5-.5-2.5z"/></svg><span>Home services<small>Plumbers, HVAC, roofers, cleaners</small></span></li>
-      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9h12v4a6 6 0 0 1-12 0zM17 10h1.5a2.5 2.5 0 0 1 0 5H16M8 3v3M12 3v3"/></svg><span>Restaurants and cafés<small>Menus, orders, reservations</small></span></li>
-      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2-2-6-2-7 1-1 4 1 7 2 11 .5 2 2 2 2.5 0L11 14h2l1.5 4c.5 2 2 2 2.5 0 1-4 3-7 2-11-1-3-5-3-7-1z"/></svg><span>Dental and health<small>Dentists, chiropractors, therapy</small></span></li>
-      <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="18" r="3"/><circle cx="18" cy="18" r="3"/><path d="M8 16L19 4M16 16L5 4"/></svg><span>Salons and beauty<small>Hair, nails, barbers, spas</small></span></li>
-      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6M7 7v10M17 7v10M20 9v6M7 12h10"/></svg><span>Fitness and studios<small>Gyms, yoga, trainers</small></span></li>
-      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 16l1.5-5h11l1.5 5zM4 16h16v3H4zM8 11l1-3h6l1 3"/></svg><span>Auto services<small>Repair shops, detailers</small></span></li>
-      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M5 8h14M7 8l-3 6a3 3 0 0 0 6 0zM17 8l-3 6a3 3 0 0 0 6 0z"/></svg><span>Professional services<small>Lawyers, accountants, agents</small></span></li>
-      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10l8-6 8 6v10H4zM10 20v-6h4v6"/></svg><span>Shops and local brands<small>Boutiques, florists, bakeries</small></span></li>
-    </ul>
   </div>
 </section>
 
-<section class="band white" id="problem">
+<section class="band who">
+  <div class="wrap who-grid">
+    <p>If customers look you up on their phone before they choose, your website is doing the selling. We build for</p>
+    <p class="kinds">plumbers, HVAC and roofers<span>,</span> cafés and restaurants<span>,</span> dentists and chiropractors<span>,</span> salons and barbers<span>,</span> gyms and yoga studios<span>,</span> auto shops<span>,</span> florists and boutiques<span>,</span> lawyers and accountants<span>, and most businesses people find on Google.</span></p>
+  </div>
+</section>
+
+<section class="band pricing" id="pricing">
+  <div class="wrap price-grid">
+    <div>
+      <h2>One price. No surprises.</h2>
+      <p class="big">$500<small>once</small></p>
+      <p class="terms">$250 to start and $250 at launch. The site and the domain are yours from day one.</p>
+    </div>
+    <div>
+      <ul class="incl">
+        <li>Custom design, up to 5 pages</li>
+        <li>All the copy written for you</li>
+        <li>Booking, ordering, quotes or calls built in</li>
+        <li>Works with Square, Toast, Vagaro and more</li>
+        <li>Local Google setup</li>
+        <li>Visit and click tracking</li>
+        <li>Two rounds of changes</li>
+        <li>Live in 21 days</li>
+      </ul>
+      <div class="care"><b>Care plan, $39 a month</b><p>Optional. Hosting, security, backups and small updates every month. Cancel any time.</p></div>
+      <div class="price-ctas"><a class="btn btn-white" href="#contact">Book a 15-minute call</a><a class="btn btn-line-w" href="#faq">Read the FAQ</a></div>
+      <p class="promise">Not live within 21 days of getting your materials? Your first three months of the care plan are free.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="process">
   <div class="wrap">
-    <div class="head">
-      <h2>Most small-business sites lose people in the first ten seconds.</h2>
-      <p class="lede">Not because the business is bad. Because the site is slow on a phone, hides the prices and makes people hunt for the next step.</p>
-    </div>
-    <div class="flows">
-      <div class="flow bad">
-        <h3>A typical small-business site</h3>
-        <ul>
-          <li><span><b>Slow on a phone</b>Five seconds of a blank screen, so they go back to Google.</span></li>
-          <li><span><b>No prices anywhere</b>So they call the competitor who shows them.</span></li>
-          <li><span><b>Booking on another website</b>A login screen on someone else's page, and they're gone.</span></li>
-        </ul>
-      </div>
-      <div class="flow good">
-        <h3>A Kelvane site</h3>
-        <ul>
-          <li><span><b>Loads in about a second</b>Built light, for phones first.</span></li>
-          <li><span><b>Prices and answers on the page</b>Fewer calls asking the same five questions.</span></li>
-          <li><span><b>One clear button</b>Book, order, call or get a quote, right on your site.</span></li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="band" id="work">
-  <div class="wrap">
-    <div class="head stack">
-      <h2>Four sample sites. Try them.</h2>
-      <p class="lede">Concept projects for fictional businesses, each built around the one thing its customers come to do. Book, order or ask for a price. Nothing is charged.</p>
-    </div>
-    <div class="grid4">
-      <a class="demo" href="demos/ridgeline/">
-        <div class="shot"><div class="browser"><div class="top"><i></i><i></i><i></i><span>ridgeline plumbing</span></div><img src="img/ridgeline-desktop.webp" width="960" height="600" alt="Ridgeline Plumbing sample site: a navy home page with a price finder next to the headline" loading="lazy" decoding="async"></div><img class="mob" src="img/ridgeline-phone.webp" width="300" height="650" alt="" loading="lazy" decoding="async"></div>
-        <div class="meta"><div><p class="kind">Home services</p><h3>Ridgeline Plumbing &amp; Air</h3></div><span class="try">Get a price</span><p class="d">Flat prices on the page and a two-hour arrival window in four taps.</p></div>
-      </a>
-      <a class="demo" href="demos/saltbox/">
-        <div class="shot"><div class="browser"><div class="top"><i></i><i></i><i></i><span>saltbox café</span></div><img src="img/saltbox-desktop.webp" width="960" height="600" alt="Saltbox Café sample site: a cream page with the menu and an order-ahead panel" loading="lazy" decoding="async"></div><img class="mob" src="img/saltbox-phone.webp" width="300" height="650" alt="" loading="lazy" decoding="async"></div>
-        <div class="meta"><div><p class="kind">Restaurant and café</p><h3>Saltbox Café</h3></div><span class="try">Order ahead</span><p class="d">The full menu with prices, and pickup orders paid before they arrive.</p></div>
-      </a>
-      <a class="demo" href="demos/brightwater/">
-        <div class="shot"><div class="browser"><div class="top"><i></i><i></i><i></i><span>brightwater dental</span></div><img src="img/brightwater-desktop.webp" width="960" height="600" alt="Brightwater Dental sample site: a soft teal page with appointment booking" loading="lazy" decoding="async"></div><img class="mob" src="img/brightwater-phone.webp" width="300" height="650" alt="" loading="lazy" decoding="async"></div>
-        <div class="meta"><div><p class="kind">Dental and health</p><h3>Brightwater Dental</h3></div><span class="try">Book a visit</span><p class="d">Cash prices, accepted insurance and new-patient booking on one page.</p></div>
-      </a>
-      <a class="demo" href="demos/juniper/">
-        <div class="shot"><div class="browser"><div class="top"><i></i><i></i><i></i><span>juniper &amp; co.</span></div><img src="img/juniper-desktop.webp" width="960" height="600" alt="Juniper and Co. sample site: an editorial salon page with booking by stylist" loading="lazy" decoding="async"></div><img class="mob" src="img/juniper-phone.webp" width="300" height="650" alt="" loading="lazy" decoding="async"></div>
-        <div class="meta"><div><p class="kind">Salon and beauty</p><h3>Juniper &amp; Co.</h3></div><span class="try">Book a stylist</span><p class="d">Every price up front, pick your stylist and hold the spot with a deposit.</p></div>
-      </a>
-    </div>
-    <p class="note">Names, prices and reviews on the sample sites are examples.</p>
-  </div>
-</section>
-
-<section class="band white" id="included">
-  <div class="wrap">
-    <div class="head">
-      <h2>Everything a small business needs. Nothing it doesn't.</h2>
-      <p class="lede">One price, one clear package. We do the work, you approve it.</p>
-    </div>
-    <dl class="rows">
-      <div><dt>Custom design, phone first</dt><dd>No templates. Up to five pages that look like your business and work where customers find you: on their phone.</dd></div>
-      <div><dt>We write the words</dt><dd>Services, prices, FAQs and policies in plain, friendly English that answers questions before they become phone calls.</dd></div>
-      <div><dt>The right button for your business</dt><dd>Online booking, ordering, quote requests or click-to-call, connected to the tools you already use, like Square, Toast, Vagaro, Housecall Pro or Calendly.</dd></div>
-      <div><dt>Found on Google, locally</dt><dd>Page titles, local business markup, a fast site and a clean link to your Google Business Profile.</dd></div>
-      <div><dt>Know what it brings in</dt><dd>We track visits and every tap on your main button, so you can see the site working.</dd></div>
-    </dl>
-  </div>
-</section>
-
-<section class="band dark" id="process">
-  <div class="wrap proc">
-    <div class="proc-lead">
-      <p class="days" aria-hidden="true">21<small>days</small></p>
-      <h2>From first call to a live site in 21 days.</h2>
-      <p class="lede">About two hours of your time in total. We handle the rest and update you every week.</p>
-    </div>
+    <h2>From first call to live site in 21 days.</h2>
+    <p class="muted" style="margin-top:18px;max-width:34em">About two hours of your time in total. We handle the rest and send you an update every week.</p>
     <ol class="steps">
       <li><p class="when">Day 1</p><h3>15-minute call</h3><p>We look at your current site together and tell you honestly whether we can help.</p></li>
-      <li><p class="when">Week 1</p><h3>Plan and words</h3><p>One short interview. We write every page and send it to you for approval.</p></li>
+      <li><p class="when">Week 1</p><h3>Plan and words</h3><p>One short interview. We write every page and send it for your approval.</p></li>
       <li><p class="when">Week 2</p><h3>Design and build</h3><p>You review the design on your phone, ask for changes, and we connect your tools.</p></li>
       <li><p class="when">Week 3</p><h3>Launch</h3><p>We test everything, connect your domain and go live. Your old site stays up until then.</p></li>
     </ol>
   </div>
 </section>
 
-<section class="band" id="pricing">
-  <div class="wrap">
-    <div class="head">
-      <h2>One honest price.</h2>
-      <p class="lede">Most agencies charge thousands. We keep it simple: a flat price for the site, and an optional plan if you want us to look after it.</p>
-    </div>
-    <div class="prices">
-      <div class="price main">
-        <h3>Your website</h3>
-        <p class="amt">$500<small> once</small></p>
-        <p class="terms">Half to start, half at launch. The site is yours from day one.</p>
-        <ul><li>Custom design, up to 5 pages</li><li>All the copy written for you</li><li>Booking, ordering, quotes or calls built in</li><li>Local Google setup</li><li>Visit and click tracking</li><li>Two rounds of changes</li></ul>
-        <a class="btn btn-mint" href="#contact">Start with a free review</a>
-      </div>
-      <div class="price">
-        <h3>Care plan</h3>
-        <p class="amt">$39<small> a month</small></p>
-        <p class="terms">Optional. Cancel any time.</p>
-        <ul><li>Hosting, security and backups</li><li>Small updates every month</li><li>A short monthly report</li></ul>
-        <a class="btn btn-line" href="#contact">Ask a question</a>
-      </div>
-    </div>
-    <div class="extras">
-      <div><h3>The 21-day promise</h3><p>If your site isn't live within 21 days of receiving your materials, your first three months of the care plan are free.</p></div>
-      <div><h3>Need more?</h3><p>Extra pages, an online store or custom tools like quote calculators and review requests are quoted per project.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="band white" id="faq">
+<section class="band" id="faq" style="background:var(--stone)">
   <div class="wrap af">
     <div class="about">
-      <h2>A small studio, on purpose.</h2>
-      <p>Kelvane Studio is run by Agustín Wazne, a writer and web designer working with small businesses across the US. You talk to the person who writes your words and builds your site, not an account manager.</p>
-      <p>Keeping the team small is how we keep the price at $500 and still launch on schedule.</p>
+      <h2>One person, start to finish.</h2>
+      <p>Kelvane Studio is Agustín Wazne, a writer and web designer working with small businesses across the US. You talk to the person who writes your words and builds your site, not an account manager.</p>
+      <p>No office and no sales team is how the price stays at $500.</p>
       <div class="facts">
         <div><span>Based in</span><span>Buenos Aires, Argentina</span></div>
         <div><span>Available</span><span>US business hours, all time zones</span></div>
-        <div><span>Language</span><span>English and Spanish</span></div>
-        <div><span>Reply time</span><span>Within one business day</span></div>
+        <div><span>Languages</span><span>English and Spanish</span></div>
+        <div><span>Replies</span><span>Within one business day</span></div>
       </div>
     </div>
     <div>
       <h2 class="sr">Questions</h2>
-      <details><summary>Why is it only $500?</summary><p>We build lean, fast sites from our own design system instead of starting from zero, and we don't pay for sales teams or offices. You get a custom design, not a template.</p></details>
+      <details><summary>Why is it only $500?</summary><p>We build lean, fast sites from our own design system instead of starting from zero, and there's no agency overhead. You still get a custom design, not a template.</p></details>
       <details><summary>Do I need to change my booking or ordering software?</summary><p>No. We work with what you already use, like Square, Toast, Vagaro, Housecall Pro, Calendly or Mindbody. If you don't have anything yet, we'll suggest the simplest option.</p></details>
       <details><summary>What do you need from me?</summary><p>A short interview, your logo, your prices and a few photos of your work or space. If you don't have good photos, we'll tell you what to shoot on your phone.</p></details>
       <details><summary>Who owns the website?</summary><p>You do, from day one, along with your domain.</p></details>
-      <details><summary>Do I have to take the care plan?</summary><p>No. Without it we hand the site over to you and you host it yourself. Most clients take it so they never have to think about hosting or updates.</p></details>
+      <details><summary>Do I have to take the care plan?</summary><p>No. Without it we hand the site over and you host it yourself. Most clients take it so they never have to think about hosting or updates.</p></details>
       <details><summary>Can you work with my existing website?</summary><p>Usually we rebuild it, because it's faster and cheaper than patching an old design. We keep your domain and anything that already ranks well on Google.</p></details>
-      <details><summary>How do we pay?</summary><p>By card or bank transfer, in US dollars. $250 to start and $250 at launch.</p></details>
+      <details><summary>How do I pay?</summary><p>By card or bank transfer, in US dollars. $250 to start and $250 at launch.</p></details>
     </div>
   </div>
 </section>
 
-<section class="band dark" id="contact">
+<section class="band contact" id="contact">
   <div class="wrap contact-grid">
     <div>
-      <h2>See what your site could bring in.</h2>
-      <p class="lede">Send us your website and we'll reply within one business day with three specific things we'd change, whether or not we work together.</p>
+      <h2>Let's look at your website.</h2>
+      <p class="lede">Book 15 minutes, or send your site and we'll reply within one business day with three specific things we'd change, whether or not we work together.</p>
+      <div class="ctas"><a class="btn btn-white" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1KfPYX-tMH7V7nKBGp_af7iJ5ce58pXpeWpM7XZ6-1mz4UsmeG-Vshi0zS7KG6Zpol_GGtw8Oz" target="_blank" rel="noopener">Book a 15-minute call</a></div>
     </div>
     <div>
-      <div class="crow">
-        <p class="clabel">15-minute video call</p>
-        <p class="cval">Pick a time that suits you</p>
-        <div class="cacts"><a class="btn btn-mint" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1KfPYX-tMH7V7nKBGp_af7iJ5ce58pXpeWpM7XZ6-1mz4UsmeG-Vshi0zS7KG6Zpol_GGtw8Oz" target="_blank" rel="noopener">Book a 15-minute call</a></div>
-      </div>
-      <div class="crow">
-        <p class="clabel">Email</p>
-        <p class="cval">agustin@kelvanestudio.com</p>
-        <div class="cacts"><button class="btn btn-line" type="button" data-copy="agustin@kelvanestudio.com" data-label="Email">Copy email</button><a class="clink" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=agustin@kelvanestudio.com&amp;su=Free%20site%20review" target="_blank" rel="noopener">Write from Gmail</a></div>
-      </div>
-      <div class="crow">
-        <p class="clabel">WhatsApp</p>
-        <p class="cval">+54 9 11 6639-3309</p>
-        <div class="cacts"><button class="btn btn-line" type="button" data-copy="+54 9 11 6639-3309" data-label="Number">Copy number</button><a class="clink" href="https://wa.me/5491166393309?text=Hi%20Agustin%2C%20I%27d%20like%20a%20free%20review%20of%20my%20website%3A%20" target="_blank" rel="noopener">Message on WhatsApp</a></div>
-      </div>
-      <p class="cnote">Writing instead? Include your website and what kind of business you run.</p>
+      <div class="crow"><div><p>Email</p><b>agustin@kelvanestudio.com</b></div><div class="cacts"><button class="clink" type="button" data-copy="agustin@kelvanestudio.com" data-label="Email">Copy</button><a class="clink" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=agustin@kelvanestudio.com&amp;su=Free%20site%20review" target="_blank" rel="noopener">Write from Gmail</a></div></div>
+      <div class="crow"><div><p>WhatsApp</p><b>+54 9 11 6639-3309</b></div><div class="cacts"><button class="clink" type="button" data-copy="+54 9 11 6639-3309" data-label="Number">Copy</button><a class="clink" href="https://wa.me/5491166393309?text=Hi%20Agustin%2C%20I%27d%20like%20a%20free%20review%20of%20my%20website%3A%20" target="_blank" rel="noopener">Message</a></div></div>
       <p class="toast" id="copied" role="status" aria-live="polite"></p>
     </div>
   </div>
@@ -518,38 +359,25 @@ footer{padding:56px 0 0;overflow:hidden}
 </main>
 
 <footer>
-  <div class="wrap">
-    <div class="fcols">
-      <p>Websites for small businesses across the US. $500, live in 21 days.</p>
-      <ul><li><a href="demos/ridgeline/">Plumbing sample</a></li><li><a href="demos/saltbox/">Café sample</a></li><li><a href="demos/brightwater/">Dental sample</a></li><li><a href="demos/juniper/">Salon sample</a></li></ul>
-      <ul><li><a href="#contact">agustin@kelvanestudio.com</a></li><li><a href="https://wa.me/5491166393309" rel="noopener">WhatsApp</a></li><li>© 2026 Kelvane Studio</li></ul>
-    </div>
-    <svg class="bigmark" id="bigmark" viewBox="0 0 1000 250" aria-hidden="true" focusable="false"><text x="0" y="200">Kelvane</text></svg>
+  <div class="wrap fbar">
+    <span>© 2026 Kelvane Studio. Websites for small businesses across the US.</span>
+    <ul><li><a href="demos/ridgeline/">Plumbing sample</a></li><li><a href="demos/saltbox/">Café sample</a></li><li><a href="demos/brightwater/">Dental sample</a></li><li><a href="demos/juniper/">Salon sample</a></li></ul>
   </div>
 </footer>
-<a class="mbar" id="mbar" href="#contact">Get a free site review</a>
+<a class="mbar" id="mbar" href="#contact">Book a 15-minute call</a>
 
 <script>
 {
   const hdr=document.getElementById('hdr');
   new IntersectionObserver(([e])=>hdr.classList.toggle('scrolled',!e.isIntersecting)).observe(document.getElementById('topSentinel'));
-  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* phone: cycles through four businesses until the visitor picks one */
-  const biz=[...document.querySelectorAll('.biz')],btns=[...document.querySelectorAll('.picker button')],badge=document.getElementById('badge'),bt=document.getElementById('badgeText');
-  const notes=[['New request: clogged drain','Tue, 10–12 window'],['New pickup order: $14.50','Paid, ready at 9:30'],['New patient booked','Thu 18, 9:00 am'],['Deposit paid: $20','Balayage, Fri 2:00 pm']];
-  let i=0,auto=!reduce,timer,visible=true;
-  function show(n){i=n;biz.forEach((b,k)=>b.classList.toggle('show',k===n));btns.forEach((b,k)=>b.setAttribute('aria-pressed',k===n));badge.classList.add('hide');setTimeout(()=>{bt.innerHTML='<b>'+notes[n][0]+'</b><br>'+notes[n][1];badge.classList.remove('hide')},reduce?0:500)}
-  function loop(){clearTimeout(timer);if(auto&&visible)timer=setTimeout(()=>{show((i+1)%4);loop()},3600)}
-  btns.forEach((b,k)=>b.addEventListener('click',()=>{auto=false;clearTimeout(timer);show(k)}));
-  new IntersectionObserver(([e])=>{visible=e.isIntersecting;loop()}).observe(document.querySelector('.phone'));
+  const frame=document.getElementById('liveFrame'),tabs=[...document.querySelectorAll('.tabs button')];
+  tabs.forEach(b=>b.addEventListener('click',()=>{tabs.forEach(t=>t.setAttribute('aria-pressed',t===b));frame.src=b.dataset.src;frame.title='Sample site: '+b.dataset.name+'. You can use it.'}));
 
   const toast=document.getElementById('copied');
   function done(t,l){toast.textContent=l+' copied: '+t;clearTimeout(done.t);done.t=setTimeout(()=>toast.textContent='',3000)}
-  function fallback(t,l){const x=document.createElement('textarea');x.value=t;x.style.position='fixed';x.style.opacity='0';document.body.appendChild(x);x.select();try{document.execCommand('copy');done(t,l)}catch(e){toast.textContent='Select the text above to copy it.'}x.remove()}
+  function fallback(t,l){const x=document.createElement('textarea');x.value=t;x.style.position='fixed';x.style.opacity='0';document.body.appendChild(x);x.select();try{document.execCommand('copy');done(t,l)}catch(e){toast.textContent='Select the text to copy it.'}x.remove()}
   document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',()=>{const t=b.dataset.copy,l=b.dataset.label;if(navigator.clipboard&&isSecureContext)navigator.clipboard.writeText(t).then(()=>done(t,l),()=>fallback(t,l));else fallback(t,l)}));
-
-  const bm=document.getElementById('bigmark');document.fonts.ready.then(()=>{const b=bm.querySelector('text').getBBox();if(b.width)bm.setAttribute('viewBox',b.x+' '+(b.y+b.height*.12)+' '+b.width+' '+b.height*.8)});
 
   const bar=document.getElementById('mbar');let past=false,at=false;const up=()=>bar.classList.toggle('show',past&&!at);
   new IntersectionObserver(([e])=>{past=!e.isIntersecting;up()}).observe(document.querySelector('.hero'));
