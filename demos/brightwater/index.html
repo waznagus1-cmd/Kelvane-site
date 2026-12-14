@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brightwater Dental — Family dentist in Raleigh, NC (sample site)</title>
+<meta name="description" content="Sample site by Kelvane Studio: a family dental practice with clear prices, accepted insurance and online appointment booking.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%230B4F4A'/%3E%3Cpath d='M12 38c8-10 16-10 20 0s12 10 20 0' fill='none' stroke='%237FD8C9' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preload" href="../../fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../flow.css">
+<style>
+@font-face{font-family:'Outfit';src:url('../../fonts/outfit.woff2') format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'Manrope';src:url('../../fonts/manrope.woff2') format('woff2');font-weight:200 800;font-display:swap}
+:root{--teal:#0B4F4A;--teal-2:#0F766E;--aqua:#E3F4F1;--mint:#7FD8C9;--ink:#102A28;--muted:#53625F;--line:#D6E6E3;--bg:#FAFCFB;--head:'Outfit',Arial,sans-serif;--sans:'Manrope',Arial,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+h1,h2,h3,p{margin:0}ul{margin:0;padding:0;list-style:none}
+h1,h2,h3{font-family:var(--head);font-weight:600;letter-spacing:-.025em;line-height:1.05}
+h2{font-size:clamp(32px,4.4vw,52px)}
+a{color:inherit}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:999px;font:700 16px var(--sans);text-decoration:none;background:var(--teal-2);color:#fff;transition:background .2s}
+.btn:hover{background:var(--teal)}
+.btn.soft{background:#fff;color:var(--teal);box-shadow:inset 0 0 0 1.5px var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;height:76px}
+.logo{display:flex;align-items:center;gap:10px;font:600 21px var(--head);text-decoration:none;letter-spacing:-.02em}
+nav ul{display:flex;gap:26px;margin-left:auto;font-weight:600;font-size:15px}
+nav ul a{text-decoration:none;color:var(--muted)}nav ul a:hover{color:var(--ink)}
+nav .btn{min-height:42px;padding:0 18px;font-size:15px}
+@media(max-width:860px){nav ul{display:none}nav .btn{margin-left:auto}}
+.hero{padding:40px 0 80px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;background:var(--aqua);border-radius:32px;padding:clamp(28px,5vw,64px)}
+.pill{display:inline-block;padding:6px 14px;border-radius:999px;background:#fff;color:var(--teal);font-size:14px;font-weight:700;margin-bottom:20px}
+.hero h1{font-size:clamp(44px,6.4vw,84px);color:var(--teal)}
+.hero .lede{margin:22px 0 28px;font-size:19px;color:var(--muted);max-width:30em}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.ins{margin-top:30px;font-size:14px;color:var(--muted)}.ins b{color:var(--ink)}
+.kf{--kf-ink:var(--ink);--kf-accent:var(--teal-2);--kf-line:#D6E6E3;--kf-soft:#E3F4F1;--kf-muted:#53625F;--kf-r:14px}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}}
+section{padding:clamp(64px,9vw,112px) 0}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 48px;margin-bottom:40px}
+.head p{max-width:30em;color:var(--muted)}
+.price{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.price li{background:#fff;border-radius:20px;padding:26px;box-shadow:inset 0 0 0 1px var(--line)}
+.price h3{font-size:20px;margin-bottom:6px}.price p{font-size:15px;color:var(--muted)}
+.price b{display:block;font:600 34px var(--head);color:var(--teal);margin:16px 0 0;letter-spacing:-.03em}
+.price small{font:500 14px var(--sans);color:var(--muted);letter-spacing:0}
+@media(max-width:960px){.price{grid-template-columns:1fr 1fr}}@media(max-width:560px){.price{grid-template-columns:1fr}}
+.plan{margin-top:16px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px;background:var(--teal);color:#D9F1EC;border-radius:20px;padding:28px clamp(24px,3vw,40px)}
+.plan h3{color:#fff;font-size:24px;margin-bottom:4px}
+.plan .btn{background:var(--mint);color:var(--teal)}
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.team li{display:flex;gap:18px;align-items:center;background:#fff;border-radius:20px;padding:22px;box-shadow:inset 0 0 0 1px var(--line)}
+.av{flex:none;width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font:600 22px var(--head);background:var(--aqua);color:var(--teal)}
+.team h3{font-size:19px}.team p{font-size:14.5px;color:var(--muted)}
+@media(max-width:900px){.team{grid-template-columns:1fr}}
+.faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px}
+details{border-bottom:1px solid var(--line)}details:first-of-type{border-top:1px solid var(--line)}
+summary{padding:20px 0;cursor:pointer;font:600 19px var(--head);list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}summary::after{content:"+";color:var(--teal-2);font-size:24px;line-height:1}details[open] summary::after{content:"–"}
+details p{padding:0 0 20px;color:var(--muted)}
+.loc{margin-top:28px;background:#fff;border-radius:20px;padding:24px;box-shadow:inset 0 0 0 1px var(--line);font-size:15.5px}
+.loc div{display:flex;justify-content:space-between;padding:5px 0}
+@media(max-width:860px){.faq{grid-template-columns:1fr}}
+footer{border-top:1px solid var(--line);padding:32px 0;font-size:14.5px;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<p class="sample">Sample site by Kelvane Studio. The practice, team and prices are fictional. <a href="../../#work">Back to Kelvane</a></p>
+<nav><div class="wrap">
+  <a class="logo" href="#top"><svg width="36" height="36" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="18" fill="#0B4F4A"/><path d="M12 38c8-10 16-10 20 0s12 10 20 0" fill="none" stroke="#7FD8C9" stroke-width="6" stroke-linecap="round"/></svg>Brightwater Dental</a>
+  <ul><li><a href="#prices">Prices</a></li><li><a href="#team">Our team</a></li><li><a href="#faq">Questions</a></li></ul>
+  <a class="btn" href="#book">Book a visit</a>
+</div></nav>
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="pill">New patients welcome in Raleigh</p>
+      <h1>A dentist that fits your calendar.</h1>
+      <p class="lede">Cleanings, fillings and whitening for the whole family. Pick a time online, see what you'll pay, and we'll check your insurance before you arrive.</p>
+      <div class="ctas"><a class="btn" href="#book">Book online</a><a class="btn soft" href="tel:+19195550133">(919) 555-0133</a></div>
+      <p class="ins"><b>In network with</b> Delta Dental, Cigna, MetLife, Aetna, Guardian and more</p>
+    </div>
+    <div class="kf" id="book" aria-label="Book an appointment"></div>
+  </div>
+</section>
+
+<section id="prices" style="padding-top:0">
+  <div class="wrap">
+    <div class="head"><h2>Prices, before you sit down.</h2><p>No insurance? These are our cash prices. With insurance, most cleanings cost you nothing.</p></div>
+    <ul class="price">
+      <li><h3>New patient visit</h3><p>Exam, X-rays and cleaning</p><b>$99</b></li>
+      <li><h3>Cleaning and exam</h3><p>Every six months</p><b>$135</b></li>
+      <li><h3>Tooth-colored filling</h3><p>One surface</p><b><small>from </small>$160</b></li>
+      <li><h3>Whitening</h3><p>In office, one visit</p><b>$349</b></li>
+    </ul>
+    <div class="plan"><div><h3>Brightwater Plan · $29 a month</h3><p>Two cleanings and exams a year, X-rays and 20% off everything else. No insurance needed.</p></div><a class="btn" href="#book">Join at your visit</a></div>
+  </div>
+</section>
+
+<section id="team" style="background:#fff">
+  <div class="wrap">
+    <div class="head"><h2>The people you'll see.</h2></div>
+    <ul class="team">
+      <li><span class="av" aria-hidden="true">LM</span><div><h3>Dr. Laura Mendez, DDS</h3><p>Family and cosmetic dentistry</p></div></li>
+      <li><span class="av" aria-hidden="true">JO</span><div><h3>Dr. James Okafor, DMD</h3><p>Crowns, implants and nervous patients</p></div></li>
+      <li><span class="av" aria-hidden="true">KH</span><div><h3>Kim Hollis, RDH</h3><p>Hygienist, kids' cleanings</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap faq">
+    <div><h2>Questions we hear a lot.</h2>
+      <div class="loc"><div><span>Mon – Thu</span><b>7:30 am – 6 pm</b></div><div><span>Friday</span><b>7:30 am – 1 pm</b></div><div><span>Address</span><b>210 Glenwood Ave, Raleigh</b></div></div></div>
+    <div>
+      <details open><summary>Do you take my insurance?</summary><p>We're in network with most major PPO plans. Book online and we'll check your coverage and text you what you'll owe before the visit.</p></details>
+      <details><summary>I haven't been to a dentist in years.</summary><p>That's fine, and more common than you think. Your first visit is an exam and a conversation, with no lecture.</p></details>
+      <details><summary>Do you see kids?</summary><p>Yes, from age three. Kim does most of our kids' cleanings.</p></details>
+      <details><summary>What if I need to reschedule?</summary><p>Use the link in your confirmation text, free up to 24 hours before.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><span>Brightwater Dental · Raleigh, NC</span><span>Sample site by <a href="../../">Kelvane Studio</a></span></div></footer>
+<script src="../flow.js"></script>
+<script>
+KFlow(document.getElementById('book'),{
+  steps:[
+    {title:"Have you visited us before?",choices:[["I'm a new patient","$99 first visit"],["I've been here before",""]]},
+    {title:"What's the visit for?",choices:[["Cleaning and checkup",""],["Tooth pain or something broke","seen within 24 h"],["Whitening","$349"],["Something else",""]]},
+    {title:"Pick a day and time",days:[["Tue","16"],["Wed","17"],["Thu","18"],["Fri","19"]],times:["7:30 am","9:00 am","10:30 am","1:00 pm","3:00 pm","4:30 pm"],taken:[[1,3],[0,4],[2],[3,4,5]]},
+    {title:"Confirm your appointment",summary:s=>[[s.picks[1][0],s.picks[0][0]==="I'm a new patient"?"New patient":"Returning"],["When",s.dayLabel+", "+s.time],["Insurance","We'll check it and text you"]],cta:"Confirm appointment",note:"Free to reschedule up to 24 hours before."}
+  ],
+  done:s=>({title:"See you soon.",text:"We'll text a confirmation now and your expected cost once we've checked your insurance."})
+});
+</script>
+</body>
+</html>
