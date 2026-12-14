@@ -3,159 +3,270 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ridgeline Plumbing &amp; Air — Denver plumbing, heating and AC (sample site)</title>
+<title>Ridgeline Plumbing &amp; Air · Denver plumbing, heating and AC (sample site)</title>
 <meta name="description" content="Sample site by Kelvane Studio: a Denver plumbing and HVAC company with upfront prices and online visit booking.">
 <meta name="robots" content="noindex">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230E2438'/%3E%3Cpath d='M10 44l14-18 9 11 7-8 14 15' fill='none' stroke='%23F26B1D' stroke-width='6' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E">
-<link rel="preload" href="../../fonts/familjen.woff2?v=3" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="../../fonts/hanken.woff2?v=3" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../flow.css?v=2">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F1B2A'/%3E%3Cpath d='M10 44l14-18 9 11 7-8 14 15' fill='none' stroke='%23FF6A13' stroke-width='6' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preload" href="../../fonts/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../flow.css?v=3">
 <script>if(/[?&]embed/.test(location.search))document.documentElement.classList.add("embed")</script>
 <style>
-@font-face{font-family:'Familjen Grotesk';src:url('../../fonts/familjen.woff2?v=3') format('woff2');font-weight:400 700;font-display:swap}
-@font-face{font-family:'Hanken Grotesk';src:url('../../fonts/hanken.woff2?v=3') format('woff2');font-weight:100 900;font-display:swap}
-:root{--navy:#0E2438;--navy-2:#16334D;--orange:#F26B1D;--orange-2:#D9560D;--paper:#F6F3EE;--line:#E2DCD2;--muted:#5C6670;--head:'Familjen Grotesk',Arial,sans-serif;--sans:'Hanken Grotesk',Arial,sans-serif}
+@font-face{font-family:'Barlow Condensed';src:url('../../fonts/barlow-condensed-700.woff2') format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:'Barlow Condensed';src:url('../../fonts/barlow-condensed-600.woff2') format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:'Barlow';src:url('../../fonts/barlow-400.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Barlow';src:url('../../fonts/barlow-600.woff2') format('woff2');font-weight:600 700;font-display:swap}
+:root{--ink:#0F1B2A;--steel:#1B2D42;--orange:#FF6A13;--orange-2:#E85A06;--paper:#F2EFE9;--card:#FFFDF9;--line:#DCD6CB;--muted:#5D6672;--head:'Barlow Condensed','Arial Narrow',sans-serif;--sans:'Barlow',Arial,sans-serif}
 *{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--navy);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
-h1,h2,h3,p{margin:0}ul{margin:0;padding:0;list-style:none}
-h1,h2,h3{font-family:var(--head);font-weight:700;letter-spacing:-.02em;line-height:1.05}
-h2{font-size:clamp(32px,4.4vw,52px)}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,figure,blockquote{margin:0}ul,ol{margin:0;padding:0;list-style:none}
+h1,h2,h3{font-family:var(--head);font-weight:700;line-height:.95;letter-spacing:-.005em}
+h2{font-size:clamp(40px,5.4vw,68px);text-transform:uppercase}
 a{color:inherit}
-.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:10px;font:700 16px var(--sans);text-decoration:none;background:var(--orange);color:#fff;transition:background .2s}
+img{display:block;max-width:100%;height:auto}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:6px;font:600 17px var(--sans);text-decoration:none;background:var(--orange);color:#fff;transition:background .2s,transform .2s}
 .btn:hover{background:var(--orange-2)}
-.btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.35)}
-nav{background:var(--navy);color:#fff}
-nav .wrap{display:flex;align-items:center;gap:20px;height:72px}
-.logo{display:flex;align-items:center;gap:10px;font:700 20px var(--head);text-decoration:none;letter-spacing:-.02em}
-nav ul{display:flex;gap:26px;margin-left:auto;font-weight:600;font-size:15px}
-nav ul a{text-decoration:none;opacity:.85}nav ul a:hover{opacity:1}
-.call{font-weight:700;text-decoration:none;white-space:nowrap}
-@media(max-width:820px){nav ul{display:none}.call{margin-left:auto}}
-.hero{background:var(--navy);color:#fff;padding:56px 0 80px;position:relative;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:40px 40px;mask-image:linear-gradient(90deg,#000 30%,transparent 75%)}
-.hero .wrap{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
-.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:#FFC9A8;margin-bottom:18px}
-.tag::before{content:"";width:9px;height:9px;border-radius:50%;background:#5BD68A;box-shadow:0 0 0 4px rgba(91,214,138,.2)}
-.hero h1{font-size:clamp(44px,6.6vw,86px)}
-.hero h1 em{font-style:normal;color:var(--orange)}
-.hero .lede{margin:22px 0 30px;font-size:19px;color:#C4CFDA;max-width:32em}
+.btn.line{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.4)}
+.btn.line:hover{box-shadow:inset 0 0 0 2px #fff}
+
+/* top bar + nav */
+.util{background:#08111C;color:#B9C4D0;font-size:14px}
+.util .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;height:38px}
+.live{display:inline-flex;align-items:center;gap:8px}
+.live::before{content:"";width:8px;height:8px;border-radius:50%;background:#45D483;box-shadow:0 0 0 4px rgba(69,212,131,.18)}
+.util a{color:#fff;font-weight:600;text-decoration:none}
+nav{background:var(--ink);color:#fff;position:sticky;top:0;z-index:20;border-bottom:1px solid rgba(255,255,255,.08)}
+nav .wrap{display:flex;align-items:center;gap:28px;height:70px}
+.logo{display:flex;align-items:center;gap:10px;font:700 25px/1 var(--head);text-decoration:none;text-transform:uppercase;letter-spacing:.01em;white-space:nowrap}
+.logo small{display:block;font:600 11.5px/1 var(--sans);letter-spacing:.08em;color:#8FA0B2;margin-top:3px;text-transform:none}
+nav ul{display:flex;gap:26px;margin-left:auto;font-weight:600;font-size:15.5px}
+nav ul a{text-decoration:none;color:#C9D3DD}nav ul a:hover{color:#fff}
+nav .btn{min-height:44px;padding:0 18px;font-size:15.5px}
+@media(max-width:900px){nav ul{display:none}nav .btn{margin-left:auto}}
+@media(max-width:560px){.util .hide{display:none}.logo{font-size:21px}.logo svg{width:30px;height:30px}nav .wrap{gap:12px;height:62px}nav .btn{padding:0 14px}}
+
+/* hero */
+.hero{position:relative;color:#fff;background:var(--ink);overflow:hidden}
+.hero-bg{position:absolute;inset:0}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:70% 40%}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,17,28,.96) 0%,rgba(9,17,28,.86) 38%,rgba(9,17,28,.35) 70%,rgba(9,17,28,.55) 100%),linear-gradient(0deg,rgba(9,17,28,.7),transparent 40%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1fr 400px;gap:56px;align-items:center;padding:72px 0 88px}
+.hero h1{font-size:clamp(58px,8.4vw,112px);text-transform:uppercase}
+.hero h1 span{color:var(--orange)}
+.lede{margin:26px 0 34px;font-size:20px;line-height:1.5;color:#D3DBE3;max-width:30em}
 .ctas{display:flex;flex-wrap:wrap;gap:12px}
-.proof{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:36px;font-size:14.5px;color:#C4CFDA}
-.proof b{display:block;font:700 26px var(--head);color:#fff}
-.kf{--kf-ink:var(--navy);--kf-accent:var(--orange);--kf-line:#E2DCD2;--kf-soft:#FFF2EA;--kf-muted:#5C6670;--kf-r:10px}
-@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}}
-section{padding:clamp(64px,9vw,112px) 0}
-.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 48px;margin-bottom:40px}
-.head p{max-width:30em;color:var(--muted)}
-.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.svc li{background:#fff;border-radius:14px;padding:24px;box-shadow:inset 0 0 0 1px var(--line);display:grid;gap:8px}
-.svc .ic{width:44px;height:44px;border-radius:10px;background:#FFF2EA;display:grid;place-items:center;margin-bottom:6px}
-.svc h3{font-size:21px}
-.svc p{font-size:15.5px;color:var(--muted)}
-.svc .pr{font-weight:700;font-size:15px;color:var(--navy);margin-top:4px}
-@media(max-width:900px){.svc{grid-template-columns:1fr 1fr}}@media(max-width:600px){.svc{grid-template-columns:1fr}}
-.dark{background:var(--navy-2);color:#fff}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:s}
-.steps li{border-top:3px solid var(--orange);padding-top:20px;counter-increment:s}
-.steps li::before{content:"0" counter(s);display:block;font:700 15px var(--head);color:var(--orange);margin-bottom:10px}
-.steps h3{font-size:24px;margin-bottom:8px}.steps p{color:#C4CFDA}
-@media(max-width:800px){.steps{grid-template-columns:1fr}}
-.rev{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.rev figure{margin:0;background:#fff;border-radius:14px;padding:26px;box-shadow:inset 0 0 0 1px var(--line);display:flex;flex-direction:column;gap:14px}
-.stars{color:var(--orange);letter-spacing:2px}
-.rev blockquote{margin:0;font-size:16.5px}
-.rev figcaption{margin-top:auto;font-size:14px;color:var(--muted)}
-@media(max-width:860px){.rev{grid-template-columns:1fr}}
-.area{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
-.area ul{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
-.area li{padding:8px 14px;border-radius:999px;background:#fff;box-shadow:inset 0 0 0 1px var(--line);font-size:15px;font-weight:600}
-.hours{background:#fff;border-radius:14px;padding:26px;box-shadow:inset 0 0 0 1px var(--line)}
-.hours div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line)}.hours div:last-of-type{border:0}
-@media(max-width:800px){.area{grid-template-columns:1fr}}
-.emerg{background:var(--orange);color:#fff;padding:48px 0}
-.emerg .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px}
-.emerg h2{font-size:clamp(28px,3.6vw,42px)}
-.emerg a{font:700 clamp(28px,3.6vw,42px) var(--head);color:#fff;text-decoration:none}
-footer{background:var(--navy);color:#9FB0C0;padding:36px 0;font-size:14.5px}
+.eta{display:flex;align-items:center;gap:14px;margin-top:40px;font-size:15px;color:#C3CDD7}
+.eta b{font:700 44px/1 var(--head);color:#fff}
+.eta i{width:1px;height:40px;background:rgba(255,255,255,.2)}
+@media(max-width:980px){.hero .wrap{grid-template-columns:1fr;padding:48px 0 56px}.hero-bg::after{background:linear-gradient(180deg,rgba(9,17,28,.75),rgba(9,17,28,.95) 60%)}}
+
+/* booking ticket */
+.ticket{position:relative;background:var(--card);color:var(--ink);border-radius:10px;box-shadow:0 30px 60px -20px rgba(0,0,0,.6)}
+.ticket-head{display:flex;justify-content:space-between;align-items:center;padding:16px 22px;border-bottom:2px dashed var(--line);font:600 13.5px var(--sans);color:var(--muted)}
+.ticket-head b{font:700 20px var(--head);color:var(--ink);text-transform:uppercase}
+.ticket::before,.ticket::after{content:"";position:absolute;top:54px;width:18px;height:18px;border-radius:50%;background:#0d1724}
+.ticket::before{left:-9px}.ticket::after{right:-9px}
+.kf{--kf-ink:var(--ink);--kf-accent:var(--orange);--kf-line:#E4DED3;--kf-soft:#FFF1E7;--kf-muted:#5D6672;--kf-r:6px;box-shadow:none;border-radius:0 0 10px 10px;min-height:400px;background:transparent}
+.kf .kf-h{font:700 26px/1.05 var(--head);text-transform:uppercase}
+.kf .kf-cta{border-radius:6px}
+
+/* trust strip */
+.trust{background:#fff;border-bottom:1px solid var(--line)}
+.trust ul{display:grid;grid-template-columns:repeat(4,1fr)}
+.trust li{padding:26px 24px;display:flex;align-items:center;gap:14px;font-size:15px;color:var(--muted);line-height:1.35}
+.trust li+li{border-left:1px solid var(--line)}
+.trust b{display:block;font:700 26px/1 var(--head);color:var(--ink);text-transform:uppercase;margin-bottom:3px}
+@media(max-width:860px){.trust ul{grid-template-columns:1fr 1fr}.trust li:nth-child(3){border-left:0}.trust li:nth-child(n+3){border-top:1px solid var(--line)}}
+@media(max-width:460px){.trust li{padding:18px 14px}.trust b{font-size:22px}}
+
+section{padding:clamp(72px,9vw,120px) 0}
+
+/* rate card */
+.rates{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:start}
+.rates-intro{position:sticky;top:100px}
+.rates-intro p{margin:20px 0 28px;color:var(--muted);font-size:18px;max-width:26em}
+.rates-intro img{border-radius:8px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.card{background:var(--card);border-radius:8px;box-shadow:0 1px 0 var(--line),0 0 0 1px var(--line);padding:10px 34px 30px}
+.card h3{font-size:24px;text-transform:uppercase;padding:26px 0 8px;border-bottom:3px solid var(--ink);display:flex;justify-content:space-between;align-items:baseline}
+.card h3 small{font:600 13px var(--sans);color:var(--muted);text-transform:none}
+.row{display:grid;grid-template-columns:1fr auto;gap:4px 18px;padding:16px 0;border-bottom:1px solid var(--line)}
+.row b{font-weight:600;font-size:17.5px}
+.row span{grid-column:1;color:var(--muted);font-size:15px}
+.row em{grid-row:1/3;grid-column:2;align-self:center;font:700 30px/1 var(--head);font-style:normal;text-align:right}
+.row em small{display:block;font:600 12.5px var(--sans);color:var(--muted);margin-bottom:4px}
+.card .fine{margin-top:20px;font-size:14px;color:var(--muted)}
+@media(max-width:900px){.rates{grid-template-columns:1fr}.rates-intro{position:static}.card{padding:6px 20px 24px}}
+
+/* who's coming */
+.coming{background:var(--steel);color:#fff;overflow:hidden}
+.coming .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.coming p.lead{margin:20px 0 32px;color:#C3CDD7;font-size:18.5px;max-width:28em}
+.how{display:grid;gap:22px;counter-reset:s}
+.how li{display:grid;grid-template-columns:52px 1fr;gap:16px;counter-increment:s}
+.how li::before{content:counter(s);width:52px;height:52px;border-radius:50%;display:grid;place-items:center;border:2px solid var(--orange);font:700 24px var(--head);color:var(--orange)}
+.how h3{font-size:25px;text-transform:uppercase;margin-bottom:4px}.how p{color:#C3CDD7;font-size:16px}
+.photo-stack{position:relative;padding:0 0 60px 0}
+.photo-stack img{border-radius:8px;aspect-ratio:4/5;object-fit:cover;width:82%;margin-left:auto}
+.sms{position:absolute;left:0;bottom:0;width:min(300px,78%);background:#fff;color:var(--ink);border-radius:18px;padding:16px;box-shadow:0 24px 50px -16px rgba(0,0,0,.55);font-size:14.5px}
+.sms-top{display:flex;justify-content:space-between;color:var(--muted);font-size:12.5px;margin-bottom:10px}
+.bubble{background:#EEF1F4;border-radius:16px 16px 16px 4px;padding:10px 13px;line-height:1.4}
+.bubble+.bubble{margin-top:8px}
+.bubble b{display:block}
+.map{margin-top:10px;height:8px;border-radius:8px;background:#E7EBEF;position:relative;overflow:hidden}
+.map i{position:absolute;inset:0 30% 0 0;background:var(--orange);border-radius:8px}
+@media(max-width:900px){.coming .wrap{grid-template-columns:1fr;gap:48px}}
+
+/* reviews */
+.reviews .wrap{display:grid;grid-template-columns:280px 1fr;gap:56px}
+.score{border-right:1px solid var(--line);padding-right:40px}
+.score b{display:block;font:700 120px/.85 var(--head)}
+.score .stars{color:var(--orange);font-size:22px;letter-spacing:3px;margin:12px 0 8px}
+.score p{color:var(--muted);font-size:15px}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.quotes blockquote{font-size:18px;line-height:1.5}
+.quotes figcaption{margin-top:16px;font-size:14px;color:var(--muted);font-weight:600}
+@media(max-width:980px){.reviews .wrap{grid-template-columns:1fr;gap:32px}.score{border:0;padding:0}.quotes{grid-template-columns:1fr}}
+
+/* area */
+.area{background:#fff}
+.area .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:center}
+.metro{position:relative;aspect-ratio:16/11;border-radius:8px;background:#E9EEF2;overflow:hidden}
+.metro svg{position:absolute;inset:0;width:100%;height:100%}
+.metro span{position:absolute;transform:translate(-50%,-50%);font:600 13px var(--sans);background:#fff;padding:4px 9px;border-radius:999px;box-shadow:0 2px 6px rgba(15,27,42,.12);white-space:nowrap}
+.metro span.hq{background:var(--ink);color:#fff}
+.hours h2{margin-bottom:22px}
+.hours div{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid var(--line);font-size:16.5px}
+.hours div b{font-weight:600}
+@media(max-width:900px){.area .wrap{grid-template-columns:1fr}}
+
+.emerg{background:var(--orange);color:#fff;padding:44px 0}
+.emerg .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px}
+.emerg h2{font-size:clamp(34px,4.4vw,54px)}
+.emerg a{font:700 clamp(36px,4.6vw,58px)/1 var(--head);color:#fff;text-decoration:none}
+footer{background:var(--ink);color:#8FA0B2;padding:34px 0;font-size:14.5px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
-@media(prefers-reduced-motion:reduce){*{transition:none!important}}
-.call .short{display:none;align-items:center;gap:6px;padding:8px 14px;border-radius:8px;background:var(--orange);color:#fff;font-size:14.5px}
-@media(max-width:600px){nav .wrap{height:64px;gap:12px}.logo{font-size:16.5px;white-space:nowrap}.logo svg{width:28px;height:28px}.call .num{display:none}.call .short{display:inline-flex}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 <body>
 <p class="sample">Sample site by Kelvane Studio. The business, prices and reviews are fictional. <a href="../../#work">Back to Kelvane</a></p>
+<div class="util"><div class="wrap"><span class="live">Technicians out in Denver today</span><span class="hide">24/7 emergency line <a href="tel:+13035550148">(303) 555-0148</a></span></div></div>
 <nav><div class="wrap">
-  <a class="logo" href="#top"><svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#16334D"/><path d="M10 44l14-18 9 11 7-8 14 15" fill="none" stroke="#F26B1D" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/></svg>Ridgeline Plumbing &amp; Air</a>
-  <ul><li><a href="#services">Services</a></li><li><a href="#how">How it works</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#area">Service area</a></li></ul>
-  <a class="call" href="tel:+13035550148"><span class="num">(303) 555-0148</span><span class="short">Call</span></a>
+  <a class="logo" href="#top"><svg width="36" height="36" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#1B2D42"/><path d="M10 44l14-18 9 11 7-8 14 15" fill="none" stroke="#FF6A13" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/></svg><span>Ridgeline<small>Plumbing &amp; Air · Denver</small></span></a>
+  <ul><li><a href="#prices">Prices</a></li><li><a href="#visit">How a visit works</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#area">Service area</a></li></ul>
+  <a class="btn" href="#book">Book a visit</a>
 </div></nav>
 <main id="top">
-<section class="hero">
+<section class="hero" style="padding:0">
+  <div class="hero-bg"><img src="https://images.unsplash.com/photo-1676210133055-eab6ef033ce3?auto=format&fit=crop&w=1600&q=70" srcset="https://images.unsplash.com/photo-1676210133055-eab6ef033ce3?auto=format&fit=crop&w=800&q=65 800w,https://images.unsplash.com/photo-1676210133055-eab6ef033ce3?auto=format&fit=crop&w=1600&q=70 1600w,https://images.unsplash.com/photo-1676210133055-eab6ef033ce3?auto=format&fit=crop&w=2200&q=65 2200w" sizes="100vw" alt="" width="1600" height="1067" fetchpriority="high"></div>
   <div class="wrap">
     <div>
-      <p class="tag">Technicians available today in Denver</p>
-      <h1>Fixed today.<br>Priced <em>before</em> we start.</h1>
+      <h1>Fixed today.<br><span>Priced first.</span></h1>
       <p class="lede">Plumbing, heating and air conditioning across the Denver metro. See your price, pick a two-hour window and get a text when your technician is on the way.</p>
-      <div class="ctas"><a class="btn" href="#book">Get my price</a><a class="btn ghost" href="tel:+13035550148">Call (303) 555-0148</a></div>
-      <div class="proof"><span><b>4.9</b>Google rating</span><span><b>Same day</b>on most calls</span><span><b>1-year</b>warranty on labor</span></div>
+      <div class="ctas"><a class="btn" href="#book">Get my price</a><a class="btn line" href="tel:+13035550148">Call (303) 555-0148</a></div>
+      <div class="eta"><b>94 min</b><span>average arrival time<br>for same-day calls</span><i></i><b>4.9</b><span>from 1,200+<br>Google reviews</span></div>
     </div>
-    <div class="kf" id="book" aria-label="Book a visit"></div>
-  </div>
-</section>
-
-<section id="services">
-  <div class="wrap">
-    <div class="head"><h2>Flat prices, written down.</h2><p>No surprise hourly bill. Your technician confirms the price on site before any work begins.</p></div>
-    <ul class="svc">
-      <li><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F26B1D" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3c3 4 6 7 6 11a6 6 0 0 1-12 0c0-4 3-7 6-11z"/></svg></span><h3>Leaks and burst pipes</h3><p>Find the leak, stop it and repair the line.</p><p class="pr">From $189</p></li>
-      <li><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F26B1D" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v8M8 12h8"/></svg></span><h3>Drain cleaning</h3><p>Kitchen, bath and main line clogs cleared.</p><p class="pr">From $149</p></li>
-      <li><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F26B1D" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="3"/><path d="M10 8h4"/></svg></span><h3>Water heaters</h3><p>Repair, flush or same-week replacement.</p><p class="pr">Repair from $219</p></li>
-      <li><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F26B1D" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3v18M5 7l14 10M19 7L5 17"/></svg></span><h3>AC repair and tune-up</h3><p>Back to cold air, with a full system check.</p><p class="pr">Tune-up $129</p></li>
-      <li><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F26B1D" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 21c-4 0-6-3-6-6 0-4 4-5 4-10 3 2 8 6 8 10s-2 6-6 6z"/></svg></span><h3>Furnace and heating</h3><p>No heat, short cycling or strange noises.</p><p class="pr">Diagnosis $89</p></li>
-      <li><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F26B1D" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 20h16M6 20V9l6-5 6 5v11"/></svg></span><h3>Maintenance plan</h3><p>Two visits a year and priority booking.</p><p class="pr">$15 a month</p></li>
-    </ul>
-  </div>
-</section>
-
-<section class="dark" id="how">
-  <div class="wrap">
-    <div class="head"><h2>How a visit works.</h2></div>
-    <ol class="steps" style="padding:0;list-style:none">
-      <li><h3>Book in a minute</h3><p>Tell us what's wrong and pick a two-hour window. Nothing to pay until the job is done.</p></li>
-      <li><h3>Price before work</h3><p>Your technician checks the problem and confirms a flat price. You decide.</p></li>
-      <li><h3>Fixed and covered</h3><p>We clean up, you pay by card, and the labor is covered for a year.</p></li>
-    </ol>
-  </div>
-</section>
-
-<section id="reviews">
-  <div class="wrap">
-    <div class="head"><h2>What Denver says.</h2><p>Sample reviews, written to show the layout.</p></div>
-    <div class="rev">
-      <figure><span class="stars" aria-label="5 stars">★★★★★</span><blockquote>Booked at 7 am, technician at the door by 10. The price on the site was the price I paid.</blockquote><figcaption>Dana R., Park Hill</figcaption></figure>
-      <figure><span class="stars" aria-label="5 stars">★★★★★</span><blockquote>Our furnace quit on a Sunday night. They had someone out Monday morning and it was running by lunch.</blockquote><figcaption>Marcus T., Lakewood</figcaption></figure>
-      <figure><span class="stars" aria-label="5 stars">★★★★★</span><blockquote>Clear price, tidy work and a text with the tech's photo before he arrived. Easy.</blockquote><figcaption>Priya S., Englewood</figcaption></figure>
+    <div class="ticket">
+      <div class="ticket-head"><b>Book a visit</b><span>Nothing to pay now</span></div>
+      <div class="kf" id="book" aria-label="Book a visit"></div>
     </div>
   </div>
 </section>
 
-<section id="area" style="padding-top:0">
-  <div class="wrap area">
-    <div><h2>Across the Denver metro.</h2><ul><li>Denver</li><li>Aurora</li><li>Lakewood</li><li>Englewood</li><li>Arvada</li><li>Littleton</li><li>Westminster</li><li>Centennial</li></ul></div>
-    <div class="hours"><h3 style="font-size:22px;margin-bottom:10px">Hours</h3><div><span>Monday to Friday</span><b>7 am – 7 pm</b></div><div><span>Saturday</span><b>8 am – 4 pm</b></div><div><span>Emergencies</span><b>24/7</b></div></div>
+<div class="trust"><ul class="wrap">
+  <li><span><b>Same day</b>on most calls booked by noon</span></li>
+  <li><span><b>Flat price</b>confirmed before any work</span></li>
+  <li><span><b>1-year</b>warranty on all labor</span></li>
+  <li><span><b>Licensed</b>and insured in Colorado</span></li>
+</ul></div>
+
+<section id="prices">
+  <div class="wrap rates">
+    <div class="rates-intro">
+      <h2>The price list.</h2>
+      <p>No hourly meter running. These are the prices our technicians work from, and yours is confirmed on site before anything is touched.</p>
+      <img src="https://images.unsplash.com/photo-1676210134190-3f2c0d5cf58d?auto=format&fit=crop&w=900&q=70" srcset="https://images.unsplash.com/photo-1676210134190-3f2c0d5cf58d?auto=format&fit=crop&w=600&q=65 600w,https://images.unsplash.com/photo-1676210134190-3f2c0d5cf58d?auto=format&fit=crop&w=1000&q=70 1000w" sizes="(max-width:900px) 100vw,480px" alt="A Ridgeline technician servicing a water heater" width="900" height="675" loading="lazy">
+    </div>
+    <div class="card">
+      <h3>Plumbing <small>Parts included unless noted</small></h3>
+      <div class="row"><b>Leak or burst pipe</b><span>Find it, stop it, repair the line</span><em><small>from</small>$189</em></div>
+      <div class="row"><b>Drain cleaning</b><span>Kitchen, bath or main line</span><em><small>from</small>$149</em></div>
+      <div class="row"><b>Water heater repair</b><span>Gas or electric, same-week replacement available</span><em><small>from</small>$219</em></div>
+      <div class="row"><b>Toilet or faucet repair</b><span>Running, leaking or loose</span><em><small>from</small>$129</em></div>
+      <h3>Heating &amp; cooling</h3>
+      <div class="row"><b>Diagnosis visit</b><span>Waived if you go ahead with the repair</span><em>$89</em></div>
+      <div class="row"><b>AC tune-up</b><span>Full system check and clean</span><em>$129</em></div>
+      <div class="row"><b>Furnace tune-up</b><span>Before the first cold week</span><em>$119</em></div>
+      <h3>Ridgeline plan</h3>
+      <div class="row"><b>Two visits a year</b><span>Furnace and AC checks, priority booking, 10% off repairs</span><em><small>a month</small>$15</em></div>
+      <p class="fine">Same-day emergency visits add $49. Prices for the Denver metro; no trip charge inside the service area.</p>
+    </div>
+  </div>
+</section>
+
+<section class="coming" id="visit">
+  <div class="wrap">
+    <div>
+      <h2>You'll know who's coming.</h2>
+      <p class="lead">Every visit runs the same way, whether it's a dripping faucet or a furnace on a January night.</p>
+      <ol class="how">
+        <li><div><h3>Book in a minute</h3><p>Tell us what's wrong and pick a two-hour window. Nothing to pay until the job is done.</p></div></li>
+        <li><div><h3>Get a text on the way</h3><p>Your technician's name, photo and arrival time, so you're not waiting by the door all morning.</p></div></li>
+        <li><div><h3>Price, then work</h3><p>They check the problem and confirm the flat price. You decide. Labor is covered for a year.</p></div></li>
+      </ol>
+    </div>
+    <div class="photo-stack">
+      <img src="https://images.unsplash.com/photo-1732395805034-e0bf859665e5?auto=format&fit=crop&w=900&q=70" srcset="https://images.unsplash.com/photo-1732395805034-e0bf859665e5?auto=format&fit=crop&w=600&q=65 600w,https://images.unsplash.com/photo-1732395805034-e0bf859665e5?auto=format&fit=crop&w=1000&q=70 1000w" sizes="(max-width:900px) 82vw,460px" alt="A Ridgeline technician in uniform" width="900" height="1125" loading="lazy">
+      <div class="sms" aria-label="Example text message">
+        <div class="sms-top"><b>Ridgeline</b><span>9:58 am</span></div>
+        <p class="bubble"><b>Luis is on his way.</b>Arriving around 10:40 am for your water heater visit.</p>
+        <p class="bubble">He's 12 minutes out.<span class="map" aria-hidden="true" style="display:block"><i></i></span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <div class="score"><b>4.9</b><div class="stars" aria-hidden="true">★★★★★</div><p>Average from 1,200+ Google reviews. Sample reviews shown.</p></div>
+    <div class="quotes">
+      <figure><blockquote>Booked at 7 am, technician at the door by 10. The price on the site was the price I paid.</blockquote><figcaption>Dana R., Park Hill</figcaption></figure>
+      <figure><blockquote>Our furnace quit on a Sunday night. Someone was out Monday morning and it was running by lunch.</blockquote><figcaption>Marcus T., Lakewood</figcaption></figure>
+      <figure><blockquote>Clear price, tidy work and a text with the tech's photo before he arrived. Easy.</blockquote><figcaption>Priya S., Englewood</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="area" id="area">
+  <div class="wrap">
+    <div class="metro" aria-label="Map of the service area">
+      <svg viewBox="0 0 800 550" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><g fill="none" stroke="#D3DBE2" stroke-width="2"><path d="M0 120h800M0 260h800M0 400h800M140 0v550M330 0v550M520 0v550M690 0v550"/><path d="M0 470L800 80" stroke-width="10" stroke="#DCE3E9"/><path d="M60 0q120 260 420 300t320 250" stroke="#C9E0EE" stroke-width="7"/></g><circle cx="400" cy="270" r="215" fill="rgba(255,106,19,.08)" stroke="#FF6A13" stroke-width="2" stroke-dasharray="8 8"/></svg>
+      <span class="hq" style="left:50%;top:49%">Denver</span>
+      <span style="left:31%;top:24%">Arvada</span><span style="left:48%;top:16%">Westminster</span>
+      <span style="left:27%;top:54%">Lakewood</span><span style="left:74%;top:44%">Aurora</span>
+      <span style="left:49%;top:72%">Englewood</span><span style="left:37%;top:84%">Littleton</span><span style="left:69%;top:80%">Centennial</span>
+    </div>
+    <div class="hours">
+      <h2>Across the metro.</h2>
+      <div><span>Monday to Friday</span><b>7 am – 7 pm</b></div>
+      <div><span>Saturday</span><b>8 am – 4 pm</b></div>
+      <div><span>Emergencies</span><b>24 hours, every day</b></div>
+      <div><span>Office</span><b>2150 W 29th Ave, Denver</b></div>
+    </div>
   </div>
 </section>
 
 <div class="emerg"><div class="wrap"><h2>Water where it shouldn't be?</h2><a href="tel:+13035550148">(303) 555-0148</a></div></div>
 </main>
-<footer><div class="wrap"><span>Ridgeline Plumbing &amp; Air · Licensed and insured in Colorado</span><span>Sample site by <a href="../../">Kelvane Studio</a></span></div></footer>
-<script src="../flow.js"></script>
+<footer><div class="wrap"><span>Ridgeline Plumbing &amp; Air · Licensed and insured in Colorado</span><span>Sample site by <a href="../../">Kelvane Studio</a> · Photos from Unsplash</span></div></footer>
+<script src="../flow.js?v=3"></script>
 <script>
 KFlow(document.getElementById('book'),{
   steps:[
-    {title:"What's going on?",choices:[["Leak or burst pipe","from $189"],["Clogged drain","from $149"],["No hot water","from $219"],["AC or heating problem","$89 diagnosis"]]},
+    {title:"What's going on?",choices:[["Leak or burst pipe","from $189"],["Clogged drain","from $149"],["No hot water","from $219"],["Heating or AC problem","$89 diagnosis"]]},
     {title:"How soon do you need us?",choices:[["Today","Emergency, +$49"],["Tomorrow",""],["This week",""]]},
     {title:"Pick a two-hour window",days:[["Mon","15"],["Tue","16"],["Wed","17"],["Thu","18"]],times:["8–10 am","10–12 pm","12–2 pm","2–4 pm","4–6 pm","6–8 pm"],taken:[[0,4],[1],[0,2,5],[3]]},
     {title:"Confirm your visit",summary:s=>[[s.picks[0][0],s.picks[0][1]],["Window",s.dayLabel+", "+s.time],["Due now","$0"]],cta:"Confirm visit",note:"Your technician confirms the flat price before any work."}
