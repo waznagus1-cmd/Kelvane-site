@@ -31,3 +31,4 @@
 .sample{background:#111;color:#eee;font:500 13.5px/1.4 system-ui,sans-serif;padding:9px 16px;text-align:center}.sample a{color:#fff;font-weight:700}
 
 .embed .sample{display:none}
+html.embed{scrollbar-width:none}html.embed::-webkit-scrollbar{display:none}
